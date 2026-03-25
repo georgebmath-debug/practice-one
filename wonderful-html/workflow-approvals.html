@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reviews & Approvals — Wonderful Docs</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1c1917;background:#f6f7f1}
+a{color:#3d7a72;text-decoration:none}
+a:hover{text-decoration:underline}
+.header{background:#062625;color:white;padding:16px 32px;display:flex;align-items:center;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.header a{color:white;font-weight:700;font-size:1.15rem;letter-spacing:-.01em}
+.layout{display:flex;min-height:calc(100vh - 56px)}
+.sidebar{width:256px;min-width:256px;background:white;border-right:1px solid #e5e7eb;padding:20px 0;overflow-y:auto;position:sticky;top:56px;height:calc(100vh - 56px)}
+.sidebar-label{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#9ca3af;padding:14px 20px 5px}
+.sidebar a{display:block;padding:6px 20px;font-size:.875rem;color:#4b5563;border-left:3px solid transparent}
+.sidebar a:hover{background:#f6f7f1;color:#062625;text-decoration:none}
+.sidebar a.active{color:#062625;font-weight:600;border-left-color:#3d7a72;background:#f0faf9}
+.content{flex:1;padding:48px 60px;max-width:860px;line-height:1.75}
+.content h1{font-size:2rem;font-weight:700;border-bottom:2px solid #e5e7eb;padding-bottom:12px;margin-bottom:28px}
+.content h2{font-size:1.35rem;font-weight:600;margin-top:40px;margin-bottom:14px}
+.content h3{font-size:1.05rem;font-weight:600;margin-top:28px;margin-bottom:10px;color:#374151}
+.content h4{font-size:1rem;font-weight:600;margin-top:20px;margin-bottom:8px;color:#374151}
+.content p{margin-bottom:16px}
+.content ul,.content ol{margin:0 0 16px 24px}
+.content li{margin-bottom:5px}
+.content hr{border:none;border-top:1px solid #e5e7eb;margin:40px 0}
+.content strong{font-weight:600}
+.content table{width:100%;border-collapse:collapse;margin:24px 0;font-size:.95rem}
+.content th{background:#f6f7f1;font-weight:600;padding:10px 16px;border:1px solid #e5e7eb;text-align:left}
+.content td{padding:10px 16px;border:1px solid #e5e7eb;vertical-align:top}
+.content tr:nth-child(even) td{background:#fafafa}
+.content code{background:#f3f4f6;border-radius:4px;padding:2px 6px;font-size:.875em;color:#1f2937;font-family:"SF Mono",Consolas,monospace}
+.content pre{background:#1f2937;color:#e5e7eb;border-radius:8px;padding:20px;overflow-x:auto;margin:24px 0}
+.content pre code{background:none;padding:0;color:#e5e7eb}
+.content blockquote{border-left:4px solid #3d7a72;background:#f0faf9;margin:24px 0;padding:14px 20px;border-radius:0 8px 8px 0}
+.content blockquote p{margin:0;color:#065f46;font-size:.95rem}
+.content details{border:1px solid #e5e7eb;border-radius:8px;margin:10px 0;overflow:hidden}
+.content summary{padding:14px 20px;font-weight:500;cursor:pointer;background:#fafafa;list-style:none}
+.content summary::-webkit-details-marker{display:none}
+.content summary::after{content:" +";float:right;color:#6b7280;font-weight:300}
+.content details[open] summary::after{content:" −"}
+.content details[open] summary{border-bottom:1px solid #e5e7eb}
+.content details>*:not(summary){padding:14px 20px}
+.content details p:last-child{margin-bottom:0}
+</style>
+</head>
+<body>
+<header class="header"><a href="index.html">Wonderful Docs</a></header>
+<div class="layout">
+<nav class="sidebar"><div class="sidebar-label">Getting Started</div><a href="getting-started-intro.html">Introduction</a><a href="getting-started-account-setup.html">Account Setup</a><a href="getting-started-user-management.html">User Management</a><a href="getting-started-account-security.html">Account Security</a><div class="sidebar-label">Brands & Spaces</div><a href="brands-brand-setup.html">Brand Setup</a><a href="brands-brand-guidelines.html">Brand Guidelines</a><div class="sidebar-label">Assets</div><a href="assets-library.html">Asset Library</a><a href="assets-organization.html">Organizing Assets</a><a href="assets-sharing.html">Sharing Assets</a><a href="assets-brand-assets.html">Brand Assets</a><div class="sidebar-label">Workflow</div><a href="workflow-overview.html">Workflow Overview</a><a href="workflow-tasks.html">Tasks & Projects</a><a href="workflow-approvals.html" class="active">Reviews & Approvals</a><a href="workflow-automation.html">Notifications</a><a href="workflow-tables.html">Tables</a><div class="sidebar-label">AI</div><a href="ai-nova.html">Nova AI</a><div class="sidebar-label">Integrations</div><a href="integrations-overview.html">Overview</a><a href="integrations-meta-ads.html">Meta Ads</a><a href="integrations-shopify.html">Shopify</a></nav>
+<main class="content"><h1>Reviews &amp; Approvals</h1>
+<p>Get feedback on creative assets, manage revisions, and signal approval — all within the task, without switching tools.</p>
+<hr />
+<h2>How Review Works</h2>
+<p>Review in Wonderful happens at the asset level, inside the task. Reviewers open the task, view the assets, leave threaded comments, and signal their verdict by changing the asset status.</p>
+<p>There's no separate "review tool" — everything lives in the task where the work was created.</p>
+<hr />
+<h2>Leaving Feedback</h2>
+<p>Open any task and click on an asset to enter the review view.</p>
+<p>From here you can:</p>
+<ul>
+<li><strong>Leave a comment</strong> — Type in the comment box and press Enter. Comments appear in the activity feed and notify the task assignee.</li>
+<li><strong>@mention a teammate</strong> — Type @ followed by their name to send them a notification.</li>
+<li><strong>Comment on a specific version</strong> — Use the version selector to navigate to the version you're reviewing. Your comment is linked to that version.</li>
+<li><strong>Resolve a comment</strong> — Once a revision is made, mark the comment as resolved. This keeps the thread clean without deleting the feedback history.</li>
+</ul>
+<hr />
+<h2>Asset Status</h2>
+<p>Every asset has a status that signals where it is in the review process:</p>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>In Progress</strong></td>
+<td>Being worked on, not ready for review</td>
+</tr>
+<tr>
+<td><strong>Needs Revision</strong></td>
+<td>Feedback given, revisions required</td>
+</tr>
+<tr>
+<td><strong>Ready</strong></td>
+<td>Approved and ready for ads</td>
+</tr>
+</tbody>
+</table>
+<p>Change an asset's status from the asset detail view. When all assets on a task are marked <strong>Ready</strong>, the task can move to the launch phase.</p>
+<hr />
+<h2>Moving Tasks to Approved</h2>
+<p>Approval in Wonderful is signaled by:</p>
+<ol>
+<li>Resolving all open comment threads</li>
+<li>Marking assets as <strong>Ready</strong></li>
+<li>Moving the task to the final phase (e.g., "Done" or a custom "Approved" phase)</li>
+</ol>
+<p>There's no separate approval workflow to configure — the task phase and asset status together communicate where work stands.</p>
+<hr />
+<h2>External Client Review</h2>
+<p>For clients or stakeholders without a Wonderful account:</p>
+<ol>
+<li>Open the task</li>
+<li>Click <strong>Share</strong> in the top-right</li>
+<li>Copy the public review link</li>
+<li>Send the link to your client</li>
+</ol>
+<p>External reviewers can view assets and leave comments. They provide their name when commenting. Their feedback appears in the same activity feed as internal comments.</p>
+<hr />
+<h2>Reviewing Multiple Assets</h2>
+<p>If a task has many assets:</p>
+<ul>
+<li>Switch to <strong>List view</strong> in the board to see all tasks and their asset counts</li>
+<li>Open a task and scroll through all attached assets</li>
+<li>Use the <strong>version selector</strong> on each asset to navigate to the specific version you're reviewing</li>
+</ul>
+<hr />
+<h2>Frequently Asked Questions</h2>
+<details>
+<summary>Can I set up a formal multi-step approval process?</summary>
+
+Wonderful uses phase-based workflow rather than a formal approval routing system. Move tasks through phases (e.g., Internal Review → Client Review → Approved) as work progresses. Each phase change is logged in the activity feed.
+
+</details>
+
+<details>
+<summary>Can I request changes without commenting?</summary>
+
+Set the asset status to **Needs Revision** to signal that changes are required. We recommend also leaving a comment explaining what needs to change.
+
+</details>
+
+<details>
+<summary>Do clients need a Wonderful account to review?</summary>
+
+No. Use a public review link to share any task or asset. External reviewers can comment without an account.
+
+</details>
+
+<details>
+<summary>Can I see a history of all feedback on an asset?</summary>
+
+Yes. Every comment, including resolved comments, is preserved in the asset's activity feed. You can also navigate between versions to see feedback left on earlier drafts.
+
+</details></main>
+</div>
+</body>
+</html>

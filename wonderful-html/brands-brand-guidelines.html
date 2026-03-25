@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brand Guidelines — Wonderful Docs</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1c1917;background:#f6f7f1}
+a{color:#3d7a72;text-decoration:none}
+a:hover{text-decoration:underline}
+.header{background:#062625;color:white;padding:16px 32px;display:flex;align-items:center;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.header a{color:white;font-weight:700;font-size:1.15rem;letter-spacing:-.01em}
+.layout{display:flex;min-height:calc(100vh - 56px)}
+.sidebar{width:256px;min-width:256px;background:white;border-right:1px solid #e5e7eb;padding:20px 0;overflow-y:auto;position:sticky;top:56px;height:calc(100vh - 56px)}
+.sidebar-label{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#9ca3af;padding:14px 20px 5px}
+.sidebar a{display:block;padding:6px 20px;font-size:.875rem;color:#4b5563;border-left:3px solid transparent}
+.sidebar a:hover{background:#f6f7f1;color:#062625;text-decoration:none}
+.sidebar a.active{color:#062625;font-weight:600;border-left-color:#3d7a72;background:#f0faf9}
+.content{flex:1;padding:48px 60px;max-width:860px;line-height:1.75}
+.content h1{font-size:2rem;font-weight:700;border-bottom:2px solid #e5e7eb;padding-bottom:12px;margin-bottom:28px}
+.content h2{font-size:1.35rem;font-weight:600;margin-top:40px;margin-bottom:14px}
+.content h3{font-size:1.05rem;font-weight:600;margin-top:28px;margin-bottom:10px;color:#374151}
+.content h4{font-size:1rem;font-weight:600;margin-top:20px;margin-bottom:8px;color:#374151}
+.content p{margin-bottom:16px}
+.content ul,.content ol{margin:0 0 16px 24px}
+.content li{margin-bottom:5px}
+.content hr{border:none;border-top:1px solid #e5e7eb;margin:40px 0}
+.content strong{font-weight:600}
+.content table{width:100%;border-collapse:collapse;margin:24px 0;font-size:.95rem}
+.content th{background:#f6f7f1;font-weight:600;padding:10px 16px;border:1px solid #e5e7eb;text-align:left}
+.content td{padding:10px 16px;border:1px solid #e5e7eb;vertical-align:top}
+.content tr:nth-child(even) td{background:#fafafa}
+.content code{background:#f3f4f6;border-radius:4px;padding:2px 6px;font-size:.875em;color:#1f2937;font-family:"SF Mono",Consolas,monospace}
+.content pre{background:#1f2937;color:#e5e7eb;border-radius:8px;padding:20px;overflow-x:auto;margin:24px 0}
+.content pre code{background:none;padding:0;color:#e5e7eb}
+.content blockquote{border-left:4px solid #3d7a72;background:#f0faf9;margin:24px 0;padding:14px 20px;border-radius:0 8px 8px 0}
+.content blockquote p{margin:0;color:#065f46;font-size:.95rem}
+.content details{border:1px solid #e5e7eb;border-radius:8px;margin:10px 0;overflow:hidden}
+.content summary{padding:14px 20px;font-weight:500;cursor:pointer;background:#fafafa;list-style:none}
+.content summary::-webkit-details-marker{display:none}
+.content summary::after{content:" +";float:right;color:#6b7280;font-weight:300}
+.content details[open] summary::after{content:" −"}
+.content details[open] summary{border-bottom:1px solid #e5e7eb}
+.content details>*:not(summary){padding:14px 20px}
+.content details p:last-child{margin-bottom:0}
+</style>
+</head>
+<body>
+<header class="header"><a href="index.html">Wonderful Docs</a></header>
+<div class="layout">
+<nav class="sidebar"><div class="sidebar-label">Getting Started</div><a href="getting-started-intro.html">Introduction</a><a href="getting-started-account-setup.html">Account Setup</a><a href="getting-started-user-management.html">User Management</a><a href="getting-started-account-security.html">Account Security</a><div class="sidebar-label">Brands & Spaces</div><a href="brands-brand-setup.html">Brand Setup</a><a href="brands-brand-guidelines.html" class="active">Brand Guidelines</a><div class="sidebar-label">Assets</div><a href="assets-library.html">Asset Library</a><a href="assets-organization.html">Organizing Assets</a><a href="assets-sharing.html">Sharing Assets</a><a href="assets-brand-assets.html">Brand Assets</a><div class="sidebar-label">Workflow</div><a href="workflow-overview.html">Workflow Overview</a><a href="workflow-tasks.html">Tasks & Projects</a><a href="workflow-approvals.html">Reviews & Approvals</a><a href="workflow-automation.html">Notifications</a><a href="workflow-tables.html">Tables</a><div class="sidebar-label">AI</div><a href="ai-nova.html">Nova AI</a><div class="sidebar-label">Integrations</div><a href="integrations-overview.html">Overview</a><a href="integrations-meta-ads.html">Meta Ads</a><a href="integrations-shopify.html">Shopify</a></nav>
+<main class="content"><h1>Brand Guidelines</h1>
+<p>Create and manage brand guidelines in Wonderful — the document that keeps every campaign consistent and gives Nova AI the context it needs to produce on-brand output.</p>
+<hr />
+<h2>Why Guidelines Matter</h2>
+<p>Brand guidelines in Wonderful serve two purposes: they're a style reference for your team, and they're the primary input for Nova AI.</p>
+<p>When Nova AI writes ad copy or a creative brief, it reads your brand's guidelines to:</p>
+<ul>
+<li>Match your brand's tone of voice</li>
+<li>Use approved messaging frameworks</li>
+<li>Avoid language that's off-brand</li>
+<li>Reference the right products and value propositions</li>
+</ul>
+<p><strong>Well-documented guidelines = better AI output.</strong> The more specific your guidelines, the less prompting you need.</p>
+<hr />
+<h2>Creating Brand Guidelines</h2>
+<ol>
+<li>Navigate to your brand's space</li>
+<li>Open the <strong>Brand Hub</strong> from the space sidebar</li>
+<li>Click <strong>Brand Guide</strong></li>
+<li>Use the rich text editor to document your brand</li>
+</ol>
+<p>The editor supports headings, lists, tables, embedded images, and links. Structure your guidelines like a document — sections for visual identity, voice, messaging, and usage rules.</p>
+<hr />
+<h2>What to Include</h2>
+<h3>Visual Identity</h3>
+<p><strong>Logo</strong>
+- Upload the primary logo file (SVG or PNG preferred)
+- Document clear space rules — minimum padding around the logo
+- List approved variations: horizontal, stacked, monochrome, reversed
+- State when each variation should be used
+- Note what never to do: stretch, recolor, add effects</p>
+<p><strong>Colors</strong>
+- List every brand color with hex code and RGB values
+- Distinguish primary, secondary, and accent colors
+- Note approved background combinations
+- Flag any colors that should never appear together</p>
+<p><strong>Typography</strong>
+- Name the primary and secondary typefaces
+- Specify weights and styles in use (bold for headlines, regular for body)
+- Include fallback web fonts
+- Note any character spacing or sizing rules</p>
+<p><strong>Photography and Video Style</strong>
+- Describe the visual aesthetic: candid vs. staged, bright vs. moody
+- List what should always be present (real people, products in context)
+- List what to avoid (stock-photo feel, cluttered backgrounds)</p>
+<hr />
+<h3>Brand Voice</h3>
+<p><strong>Personality</strong>
+Describe the brand's personality in 3–5 adjectives. For example: "confident, approachable, direct, human, ambitious."</p>
+<p><strong>Tone of Voice</strong>
+Write 2–4 sentences describing how the brand communicates. Is it formal or casual? Serious or playful? Expert or accessible?</p>
+<p><strong>What we sound like / What we don't sound like</strong>
+Side-by-side examples work well:</p>
+<table>
+<thead>
+<tr>
+<th>✅ Do</th>
+<th>❌ Don't</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"Get more done"</td>
+<td>"Maximize your operational efficiency"</td>
+</tr>
+<tr>
+<td>"It's okay to ask for help"</td>
+<td>"We provide comprehensive support solutions"</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Key Messages</strong>
+The core things the brand says in every market and channel:
+- Primary value proposition
+- Key differentiators
+- Proof points</p>
+<hr />
+<h3>Usage Rules and Restrictions</h3>
+<p><strong>Legal considerations</strong>
+- Trademark and copyright notices required
+- Claims that require substantiation
+- Industries or contexts where the brand doesn't operate</p>
+<p><strong>Do's and Don'ts</strong>
+A concise list of the most important rules — the ones a new team member or AI needs to know to stay on-brand.</p>
+<hr />
+<h2>Using Guidelines in Tasks</h2>
+<p>When creating a task brief, Wonderful automatically surfaces the space's guidelines as context. Creators can reference key messaging and visual rules without leaving the task.</p>
+<hr />
+<h2>Sharing Guidelines</h2>
+<p>Share your brand guidelines with partners, contractors, or agencies:</p>
+<ol>
+<li>Open the Brand Guide</li>
+<li>Click <strong>Share</strong> in the top-right</li>
+<li>Set to public view for a read-only link</li>
+<li>Send the link — no Wonderful account required to view</li>
+</ol>
+<hr />
+<h2>Version Control</h2>
+<p>Every time guidelines are saved, a new version is created automatically. Use version history to:</p>
+<ul>
+<li>See what changed and when</li>
+<li>Restore a previous version if a change was incorrect</li>
+</ul>
+<hr />
+<h2>Frequently Asked Questions</h2>
+<details>
+<summary>Can I import existing brand guidelines from another document?</summary>
+
+Not via direct import currently. The recommended approach is to paste your content into the rich text editor and format it. PDF or Word import is on the roadmap.
+
+</details>
+
+<details>
+<summary>Do I need guidelines before using Nova AI?</summary>
+
+No. Nova AI works without guidelines, but its output is more generic. The more guidelines you have documented, the more on-brand the output becomes.
+
+</details>
+
+<details>
+<summary>Who can edit brand guidelines?</summary>
+
+Space Admins and Workspace Admins can edit guidelines. Space Members and Viewers can read them.
+
+</details>
+
+<details>
+<summary>Are guidelines private by default?</summary>
+
+Yes. Guidelines are only visible to workspace members by default. Only generate a public view link if you explicitly want to share externally.
+
+</details>
+
+<details>
+<summary>What happens to guidelines if I archive a space?</summary>
+
+Guidelines are preserved along with all other space data when a space is archived. They're accessible again if the space is restored.
+
+</details></main>
+</div>
+</body>
+</html>

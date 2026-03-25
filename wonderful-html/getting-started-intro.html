@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Introduction — Wonderful Docs</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1c1917;background:#f6f7f1}
+a{color:#3d7a72;text-decoration:none}
+a:hover{text-decoration:underline}
+.header{background:#062625;color:white;padding:16px 32px;display:flex;align-items:center;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.header a{color:white;font-weight:700;font-size:1.15rem;letter-spacing:-.01em}
+.layout{display:flex;min-height:calc(100vh - 56px)}
+.sidebar{width:256px;min-width:256px;background:white;border-right:1px solid #e5e7eb;padding:20px 0;overflow-y:auto;position:sticky;top:56px;height:calc(100vh - 56px)}
+.sidebar-label{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#9ca3af;padding:14px 20px 5px}
+.sidebar a{display:block;padding:6px 20px;font-size:.875rem;color:#4b5563;border-left:3px solid transparent}
+.sidebar a:hover{background:#f6f7f1;color:#062625;text-decoration:none}
+.sidebar a.active{color:#062625;font-weight:600;border-left-color:#3d7a72;background:#f0faf9}
+.content{flex:1;padding:48px 60px;max-width:860px;line-height:1.75}
+.content h1{font-size:2rem;font-weight:700;border-bottom:2px solid #e5e7eb;padding-bottom:12px;margin-bottom:28px}
+.content h2{font-size:1.35rem;font-weight:600;margin-top:40px;margin-bottom:14px}
+.content h3{font-size:1.05rem;font-weight:600;margin-top:28px;margin-bottom:10px;color:#374151}
+.content h4{font-size:1rem;font-weight:600;margin-top:20px;margin-bottom:8px;color:#374151}
+.content p{margin-bottom:16px}
+.content ul,.content ol{margin:0 0 16px 24px}
+.content li{margin-bottom:5px}
+.content hr{border:none;border-top:1px solid #e5e7eb;margin:40px 0}
+.content strong{font-weight:600}
+.content table{width:100%;border-collapse:collapse;margin:24px 0;font-size:.95rem}
+.content th{background:#f6f7f1;font-weight:600;padding:10px 16px;border:1px solid #e5e7eb;text-align:left}
+.content td{padding:10px 16px;border:1px solid #e5e7eb;vertical-align:top}
+.content tr:nth-child(even) td{background:#fafafa}
+.content code{background:#f3f4f6;border-radius:4px;padding:2px 6px;font-size:.875em;color:#1f2937;font-family:"SF Mono",Consolas,monospace}
+.content pre{background:#1f2937;color:#e5e7eb;border-radius:8px;padding:20px;overflow-x:auto;margin:24px 0}
+.content pre code{background:none;padding:0;color:#e5e7eb}
+.content blockquote{border-left:4px solid #3d7a72;background:#f0faf9;margin:24px 0;padding:14px 20px;border-radius:0 8px 8px 0}
+.content blockquote p{margin:0;color:#065f46;font-size:.95rem}
+.content details{border:1px solid #e5e7eb;border-radius:8px;margin:10px 0;overflow:hidden}
+.content summary{padding:14px 20px;font-weight:500;cursor:pointer;background:#fafafa;list-style:none}
+.content summary::-webkit-details-marker{display:none}
+.content summary::after{content:" +";float:right;color:#6b7280;font-weight:300}
+.content details[open] summary::after{content:" −"}
+.content details[open] summary{border-bottom:1px solid #e5e7eb}
+.content details>*:not(summary){padding:14px 20px}
+.content details p:last-child{margin-bottom:0}
+</style>
+</head>
+<body>
+<header class="header"><a href="index.html">Wonderful Docs</a></header>
+<div class="layout">
+<nav class="sidebar"><div class="sidebar-label">Getting Started</div><a href="getting-started-intro.html" class="active">Introduction</a><a href="getting-started-account-setup.html">Account Setup</a><a href="getting-started-user-management.html">User Management</a><a href="getting-started-account-security.html">Account Security</a><div class="sidebar-label">Brands & Spaces</div><a href="brands-brand-setup.html">Brand Setup</a><a href="brands-brand-guidelines.html">Brand Guidelines</a><div class="sidebar-label">Assets</div><a href="assets-library.html">Asset Library</a><a href="assets-organization.html">Organizing Assets</a><a href="assets-sharing.html">Sharing Assets</a><a href="assets-brand-assets.html">Brand Assets</a><div class="sidebar-label">Workflow</div><a href="workflow-overview.html">Workflow Overview</a><a href="workflow-tasks.html">Tasks & Projects</a><a href="workflow-approvals.html">Reviews & Approvals</a><a href="workflow-automation.html">Notifications</a><a href="workflow-tables.html">Tables</a><div class="sidebar-label">AI</div><a href="ai-nova.html">Nova AI</a><div class="sidebar-label">Integrations</div><a href="integrations-overview.html">Overview</a><a href="integrations-meta-ads.html">Meta Ads</a><a href="integrations-shopify.html">Shopify</a></nav>
+<main class="content"><h1>Getting Started with Wonderful</h1>
+<p>Set up your workspace, create your first space, and run your first creative workflow — the creative marketing platform for performance teams.</p>
+<p>Wonderful connects three things that are normally siloed:</p>
+<ol>
+<li><strong>Digital Asset Management (DAM)</strong> — A single place to store, version, and search every creative file your team produces.</li>
+<li><strong>Creative Workflow</strong> — Work moves from brief → production → review → approval on visual boards, with comments and version history attached to each asset.</li>
+<li><strong>Meta Ads Publishing</strong> — Approved assets flow directly to Facebook and Instagram ads from the Ad Launcher tool, no switching to Ads Manager.</li>
+</ol>
+<hr />
+<h2>For Agencies</h2>
+<p>If you're an agency managing work for multiple clients, Wonderful is structured around that model from the start. Each client gets its own <strong>Space</strong> — a fully isolated environment with its own assets, tasks, guidelines, and ad tools.</p>
+<p><strong>Recommended path:</strong>
+1. <a href="#step-1-create-your-workspace">Create your workspace</a>
+2. <a href="../brands/brand-setup">Create one Space per client</a>
+3. <a href="../brands/brand-setup#setting-up-the-brand-hub">Set up a Brand Hub for each client</a>
+4. <a href="../integrations/meta-ads">Connect Meta Ads</a>
+5. <a href="../getting-started/user-management">Invite your team and clients</a></p>
+<hr />
+<h2>For In-House Teams</h2>
+<p>If you're an in-house brand or marketing team, start with a single Space for your brand.</p>
+<p><strong>Recommended path:</strong>
+1. <a href="#step-1-create-your-workspace">Create your workspace</a>
+2. <a href="../brands/brand-setup">Create a Space for your brand</a>
+3. <a href="../brands/brand-setup#setting-up-the-brand-hub">Set up your Brand Hub</a>
+4. <a href="../assets/library">Upload your assets</a>
+5. <a href="../workflow/tasks">Start your first campaign task</a></p>
+<hr />
+<h2>Step 1: Create Your Workspace</h2>
+<p>Your workspace is the top-level container for your whole organization.</p>
+<ol>
+<li>Go to <a href="https://app.usewonderful.com">app.usewonderful.com</a> and click <strong>Sign up</strong></li>
+<li>Enter your email and create a password, or sign in with Google</li>
+<li>Name your workspace — use your company or agency name</li>
+<li>Choose your role: <strong>Agency</strong>, <strong>In-house team</strong>, or <strong>Freelancer</strong></li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> A credit card is required to create an account, including during the free trial. You won't be charged until the trial ends. Cancel anytime from <strong>Workspace Settings → Billing</strong>.</p>
+</blockquote>
+<hr />
+<h2>Step 2: Create Your First Space</h2>
+<p>In Wonderful, every brand or client is a <strong>space</strong>. Spaces keep assets, tasks, guidelines, and ad tools fully separated.</p>
+<ol>
+<li>From the sidebar, click the <strong>+</strong> icon next to Spaces</li>
+<li>Enter the brand name</li>
+<li>Click <strong>Create</strong></li>
+</ol>
+<p>The space is created immediately and you're taken to its home.</p>
+<blockquote>
+<p>See <a href="../brands/brand-setup">Brand Setup</a> for the complete guide to configuring spaces, roles, and Brand Hubs.</p>
+</blockquote>
+<hr />
+<h2>Step 3: Invite Your Team</h2>
+<ol>
+<li>Go to <strong>Workspace Settings → Members</strong></li>
+<li>Click <strong>Invite</strong></li>
+<li>Enter email addresses</li>
+<li>Select a role and which spaces they should join</li>
+<li>Click <strong>Send invitation</strong></li>
+</ol>
+<p>Invitees receive an email with a link to join your workspace and the selected spaces.</p>
+<blockquote>
+<p>See <a href="../getting-started/user-management">User Management</a> for role details and permissions.</p>
+</blockquote>
+<hr />
+<h2>Step 4: Connect Your Integrations</h2>
+<h3>Meta Ads</h3>
+<p>Connect your Meta Business Manager to launch ads directly from Wonderful.</p>
+<ol>
+<li>Go to <strong>Workspace Settings → Integrations</strong></li>
+<li>Click <strong>Connect</strong> next to Meta</li>
+<li>Authorize with your Facebook account</li>
+<li>Select your ad account(s) and link each to a space</li>
+</ol>
+<h3>Slack</h3>
+<ol>
+<li>Go to <strong>Workspace Settings → Integrations</strong></li>
+<li>Click <strong>Connect</strong> next to Slack</li>
+<li>Authorize and configure which events post to which channels</li>
+</ol>
+<blockquote>
+<p>See <a href="../integrations/overview">Integrations Overview</a> for details.</p>
+</blockquote>
+<hr />
+<h2>Step 5: Create Your First Task</h2>
+<ol>
+<li>Navigate to your space and click <strong>+ Add Task</strong></li>
+<li>Give it a name (e.g., "Summer Sale Hero Video")</li>
+<li>Set the status and assign a team member</li>
+<li>Open the task to write a brief and attach assets</li>
+</ol>
+<blockquote>
+<p>See <a href="../workflow/tasks">Tasks &amp; Projects</a> for a full walkthrough.</p>
+</blockquote>
+<hr />
+<h2>What's Next</h2>
+<table>
+<thead>
+<tr>
+<th>Where to go</th>
+<th>What you'll learn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../brands/brand-setup">Brand Setup</a></td>
+<td>Creating spaces with guidelines, products, and tools</td>
+</tr>
+<tr>
+<td><a href="../assets/library">Asset Library</a></td>
+<td>Organizing and searching your creative files</td>
+</tr>
+<tr>
+<td><a href="../workflow/overview">Workflow Overview</a></td>
+<td>How work moves from brief to published ad</td>
+</tr>
+<tr>
+<td><a href="../integrations/meta-ads">Meta Ads</a></td>
+<td>Publishing Facebook and Instagram ads</td>
+</tr>
+<tr>
+<td><a href="../ai/nova-ai">Nova AI</a></td>
+<td>AI-powered brief writing and copy generation</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Frequently Asked Questions</h2>
+<details>
+<summary>Is Wonderful available on mobile?</summary>
+
+Wonderful is a web application accessible at `app.usewonderful.com` from any browser on any device. Native mobile apps are on the roadmap.
+
+</details>
+
+<details>
+<summary>How long does setup take?</summary>
+
+Most teams are operational in under an hour. Connecting Meta Ads takes 10–15 minutes.
+
+</details>
+
+<details>
+<summary>Do I need to use all the features?</summary>
+
+No. Some teams use Wonderful only for asset management and workflows. Others use it primarily for Meta Ads publishing. Use what's useful for your team.
+
+</details>
+
+<details>
+<summary>Where is my data stored?</summary>
+
+Wonderful is built on Supabase (PostgreSQL) with assets stored in secure cloud storage in the US. All data is encrypted in transit and at rest.
+
+</details></main>
+</div>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>User Management — Wonderful Docs</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1c1917;background:#f6f7f1}
+a{color:#3d7a72;text-decoration:none}
+a:hover{text-decoration:underline}
+.header{background:#062625;color:white;padding:16px 32px;display:flex;align-items:center;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.header a{color:white;font-weight:700;font-size:1.15rem;letter-spacing:-.01em}
+.layout{display:flex;min-height:calc(100vh - 56px)}
+.sidebar{width:256px;min-width:256px;background:white;border-right:1px solid #e5e7eb;padding:20px 0;overflow-y:auto;position:sticky;top:56px;height:calc(100vh - 56px)}
+.sidebar-label{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#9ca3af;padding:14px 20px 5px}
+.sidebar a{display:block;padding:6px 20px;font-size:.875rem;color:#4b5563;border-left:3px solid transparent}
+.sidebar a:hover{background:#f6f7f1;color:#062625;text-decoration:none}
+.sidebar a.active{color:#062625;font-weight:600;border-left-color:#3d7a72;background:#f0faf9}
+.content{flex:1;padding:48px 60px;max-width:860px;line-height:1.75}
+.content h1{font-size:2rem;font-weight:700;border-bottom:2px solid #e5e7eb;padding-bottom:12px;margin-bottom:28px}
+.content h2{font-size:1.35rem;font-weight:600;margin-top:40px;margin-bottom:14px}
+.content h3{font-size:1.05rem;font-weight:600;margin-top:28px;margin-bottom:10px;color:#374151}
+.content h4{font-size:1rem;font-weight:600;margin-top:20px;margin-bottom:8px;color:#374151}
+.content p{margin-bottom:16px}
+.content ul,.content ol{margin:0 0 16px 24px}
+.content li{margin-bottom:5px}
+.content hr{border:none;border-top:1px solid #e5e7eb;margin:40px 0}
+.content strong{font-weight:600}
+.content table{width:100%;border-collapse:collapse;margin:24px 0;font-size:.95rem}
+.content th{background:#f6f7f1;font-weight:600;padding:10px 16px;border:1px solid #e5e7eb;text-align:left}
+.content td{padding:10px 16px;border:1px solid #e5e7eb;vertical-align:top}
+.content tr:nth-child(even) td{background:#fafafa}
+.content code{background:#f3f4f6;border-radius:4px;padding:2px 6px;font-size:.875em;color:#1f2937;font-family:"SF Mono",Consolas,monospace}
+.content pre{background:#1f2937;color:#e5e7eb;border-radius:8px;padding:20px;overflow-x:auto;margin:24px 0}
+.content pre code{background:none;padding:0;color:#e5e7eb}
+.content blockquote{border-left:4px solid #3d7a72;background:#f0faf9;margin:24px 0;padding:14px 20px;border-radius:0 8px 8px 0}
+.content blockquote p{margin:0;color:#065f46;font-size:.95rem}
+.content details{border:1px solid #e5e7eb;border-radius:8px;margin:10px 0;overflow:hidden}
+.content summary{padding:14px 20px;font-weight:500;cursor:pointer;background:#fafafa;list-style:none}
+.content summary::-webkit-details-marker{display:none}
+.content summary::after{content:" +";float:right;color:#6b7280;font-weight:300}
+.content details[open] summary::after{content:" −"}
+.content details[open] summary{border-bottom:1px solid #e5e7eb}
+.content details>*:not(summary){padding:14px 20px}
+.content details p:last-child{margin-bottom:0}
+</style>
+</head>
+<body>
+<header class="header"><a href="index.html">Wonderful Docs</a></header>
+<div class="layout">
+<nav class="sidebar"><div class="sidebar-label">Getting Started</div><a href="getting-started-intro.html">Introduction</a><a href="getting-started-account-setup.html">Account Setup</a><a href="getting-started-user-management.html" class="active">User Management</a><a href="getting-started-account-security.html">Account Security</a><div class="sidebar-label">Brands & Spaces</div><a href="brands-brand-setup.html">Brand Setup</a><a href="brands-brand-guidelines.html">Brand Guidelines</a><div class="sidebar-label">Assets</div><a href="assets-library.html">Asset Library</a><a href="assets-organization.html">Organizing Assets</a><a href="assets-sharing.html">Sharing Assets</a><a href="assets-brand-assets.html">Brand Assets</a><div class="sidebar-label">Workflow</div><a href="workflow-overview.html">Workflow Overview</a><a href="workflow-tasks.html">Tasks & Projects</a><a href="workflow-approvals.html">Reviews & Approvals</a><a href="workflow-automation.html">Notifications</a><a href="workflow-tables.html">Tables</a><div class="sidebar-label">AI</div><a href="ai-nova.html">Nova AI</a><div class="sidebar-label">Integrations</div><a href="integrations-overview.html">Overview</a><a href="integrations-meta-ads.html">Meta Ads</a><a href="integrations-shopify.html">Shopify</a></nav>
+<main class="content"><h1>User Management</h1>
+<p>Invite teammates, assign roles, and manage who has access to your workspace and spaces.</p>
+<hr />
+<h2>Workspace Roles vs Space Roles</h2>
+<p>Wonderful has two levels of access control:</p>
+<p><strong>Workspace roles</strong> control what a person can do across the entire workspace — settings, billing, and member management.</p>
+<p><strong>Space roles</strong> control what a person can do within a specific space — its assets, tasks, guidelines, and ad tools.</p>
+<p>A person can have different roles in different spaces. For example, a creative director might be a Space Admin in one client's space and a Space Member in another.</p>
+<hr />
+<h2>Workspace Roles</h2>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>What they can do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Admin</strong></td>
+<td>Full workspace control: manage members, billing, integrations, and all spaces</td>
+</tr>
+<tr>
+<td><strong>Member</strong></td>
+<td>Work within spaces they're invited to; cannot access workspace settings</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Inviting Members to Your Workspace</h2>
+<ol>
+<li>Go to <strong>Workspace Settings → Members</strong></li>
+<li>Click <strong>Invite</strong></li>
+<li>Enter the person's email address</li>
+<li>Select their workspace role (Member is the default)</li>
+<li>Select which spaces they should join</li>
+<li>Click <strong>Send invitation</strong></li>
+</ol>
+<p>Invitees receive an email with a link to accept. Once they accept, they appear in the Members list.</p>
+<hr />
+<h2>Managing Existing Members</h2>
+<p>From <strong>Workspace Settings → Members</strong>, you can:</p>
+<ul>
+<li><strong>Change workspace role</strong> — Click the role dropdown next to any member</li>
+<li><strong>Remove a member</strong> — Click the <strong>...</strong> menu next to a member and select Remove</li>
+<li><strong>View space membership</strong> — See which spaces each member belongs to</li>
+</ul>
+<hr />
+<h2>Space Roles</h2>
+<p>Each space has its own set of members with individual roles:</p>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>What they can do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Space Admin</strong></td>
+<td>Full control: settings, members, Brand Hub, integrations, all content</td>
+</tr>
+<tr>
+<td><strong>Space Member</strong></td>
+<td>Create and edit tasks, upload and manage assets, create and launch ads, comment</td>
+</tr>
+<tr>
+<td><strong>Space Viewer</strong></td>
+<td>View-only — see assets and tasks, leave comments, no editing</td>
+</tr>
+</tbody>
+</table>
+<p><strong>When to use each role:</strong>
+- Assign <strong>Space Admin</strong> to account leads or creative directors who manage the space
+- Assign <strong>Space Member</strong> to designers, strategists, and media buyers actively working on the account
+- Assign <strong>Space Viewer</strong> to clients, external stakeholders, or anyone who needs to review work without editing it</p>
+<hr />
+<h2>Inviting Members to a Space</h2>
+<p>From within a space:</p>
+<ol>
+<li>Click <strong>Space Members</strong> in the top-right of the space</li>
+<li>Type the person's name or email in the invite field</li>
+<li>Select their role from the dropdown (Viewer is the default)</li>
+<li>Click <strong>Invite</strong></li>
+</ol>
+<p>You can also share a <strong>space link</strong> (click <strong>Copy space link</strong>) to give someone direct access to join.</p>
+<hr />
+<h2>Client Access</h2>
+<p>Agencies can invite brand-side clients into a shared space so they can review work, leave comments, and approve assets — without seeing any other client's work.</p>
+<p><strong>Recommended setup:</strong>
+1. Create a space specifically for client-facing work (e.g., "Acme — Client View")
+2. Invite the client as a <strong>Space Viewer</strong>
+3. They join Wonderful for free and see only that space</p>
+<p>Clients cannot see your internal spaces, other clients' spaces, or workspace-level settings.</p>
+<hr />
+<h2>Removing Access</h2>
+<p>To remove a member from a space:</p>
+<ol>
+<li>Click <strong>Space Members</strong></li>
+<li>Find the person in the list</li>
+<li>Click the <strong>...</strong> menu next to their name and select Remove</li>
+</ol>
+<p>To remove a member from the workspace entirely:</p>
+<ol>
+<li>Go to <strong>Workspace Settings → Members</strong></li>
+<li>Click <strong>...</strong> next to the member</li>
+<li>Select <strong>Remove from workspace</strong></li>
+</ol>
+<p>Removing someone from the workspace removes them from all spaces automatically.</p>
+<hr />
+<h2>Frequently Asked Questions</h2>
+<details>
+<summary>Can a person be in multiple spaces at once?</summary>
+
+Yes. Workspace members can belong to as many spaces as needed. They see each space in the sidebar and can switch between them freely.
+
+</details>
+
+<details>
+<summary>Can a client review work without creating a Wonderful account?</summary>
+
+Yes. You can share a **public review link** from any task or asset. External reviewers can leave comments after providing their name — no Wonderful account required. See [Sharing Assets & Tasks](/docs/assets/sharing) for details.
+
+</details>
+
+<details>
+<summary>What happens when I remove a member?</summary>
+
+Removing a member revokes their access immediately. Their past comments, task assignments, and uploaded assets are preserved.
+
+</details>
+
+<details>
+<summary>Is there a limit on the number of members I can invite?</summary>
+
+Member limits vary by plan. See [usewonderful.com/pricing](https://www.usewonderful.com/pricing) for details.
+
+</details></main>
+</div>
+</body>
+</html>

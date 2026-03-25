@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nova AI — Wonderful Docs</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1c1917;background:#f6f7f1}
+a{color:#3d7a72;text-decoration:none}
+a:hover{text-decoration:underline}
+.header{background:#062625;color:white;padding:16px 32px;display:flex;align-items:center;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.header a{color:white;font-weight:700;font-size:1.15rem;letter-spacing:-.01em}
+.layout{display:flex;min-height:calc(100vh - 56px)}
+.sidebar{width:256px;min-width:256px;background:white;border-right:1px solid #e5e7eb;padding:20px 0;overflow-y:auto;position:sticky;top:56px;height:calc(100vh - 56px)}
+.sidebar-label{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#9ca3af;padding:14px 20px 5px}
+.sidebar a{display:block;padding:6px 20px;font-size:.875rem;color:#4b5563;border-left:3px solid transparent}
+.sidebar a:hover{background:#f6f7f1;color:#062625;text-decoration:none}
+.sidebar a.active{color:#062625;font-weight:600;border-left-color:#3d7a72;background:#f0faf9}
+.content{flex:1;padding:48px 60px;max-width:860px;line-height:1.75}
+.content h1{font-size:2rem;font-weight:700;border-bottom:2px solid #e5e7eb;padding-bottom:12px;margin-bottom:28px}
+.content h2{font-size:1.35rem;font-weight:600;margin-top:40px;margin-bottom:14px}
+.content h3{font-size:1.05rem;font-weight:600;margin-top:28px;margin-bottom:10px;color:#374151}
+.content h4{font-size:1rem;font-weight:600;margin-top:20px;margin-bottom:8px;color:#374151}
+.content p{margin-bottom:16px}
+.content ul,.content ol{margin:0 0 16px 24px}
+.content li{margin-bottom:5px}
+.content hr{border:none;border-top:1px solid #e5e7eb;margin:40px 0}
+.content strong{font-weight:600}
+.content table{width:100%;border-collapse:collapse;margin:24px 0;font-size:.95rem}
+.content th{background:#f6f7f1;font-weight:600;padding:10px 16px;border:1px solid #e5e7eb;text-align:left}
+.content td{padding:10px 16px;border:1px solid #e5e7eb;vertical-align:top}
+.content tr:nth-child(even) td{background:#fafafa}
+.content code{background:#f3f4f6;border-radius:4px;padding:2px 6px;font-size:.875em;color:#1f2937;font-family:"SF Mono",Consolas,monospace}
+.content pre{background:#1f2937;color:#e5e7eb;border-radius:8px;padding:20px;overflow-x:auto;margin:24px 0}
+.content pre code{background:none;padding:0;color:#e5e7eb}
+.content blockquote{border-left:4px solid #3d7a72;background:#f0faf9;margin:24px 0;padding:14px 20px;border-radius:0 8px 8px 0}
+.content blockquote p{margin:0;color:#065f46;font-size:.95rem}
+.content details{border:1px solid #e5e7eb;border-radius:8px;margin:10px 0;overflow:hidden}
+.content summary{padding:14px 20px;font-weight:500;cursor:pointer;background:#fafafa;list-style:none}
+.content summary::-webkit-details-marker{display:none}
+.content summary::after{content:" +";float:right;color:#6b7280;font-weight:300}
+.content details[open] summary::after{content:" −"}
+.content details[open] summary{border-bottom:1px solid #e5e7eb}
+.content details>*:not(summary){padding:14px 20px}
+.content details p:last-child{margin-bottom:0}
+</style>
+</head>
+<body>
+<header class="header"><a href="index.html">Wonderful Docs</a></header>
+<div class="layout">
+<nav class="sidebar"><div class="sidebar-label">Getting Started</div><a href="getting-started-intro.html">Introduction</a><a href="getting-started-account-setup.html">Account Setup</a><a href="getting-started-user-management.html">User Management</a><a href="getting-started-account-security.html">Account Security</a><div class="sidebar-label">Brands & Spaces</div><a href="brands-brand-setup.html">Brand Setup</a><a href="brands-brand-guidelines.html">Brand Guidelines</a><div class="sidebar-label">Assets</div><a href="assets-library.html">Asset Library</a><a href="assets-organization.html">Organizing Assets</a><a href="assets-sharing.html">Sharing Assets</a><a href="assets-brand-assets.html">Brand Assets</a><div class="sidebar-label">Workflow</div><a href="workflow-overview.html">Workflow Overview</a><a href="workflow-tasks.html">Tasks & Projects</a><a href="workflow-approvals.html">Reviews & Approvals</a><a href="workflow-automation.html">Notifications</a><a href="workflow-tables.html">Tables</a><div class="sidebar-label">AI</div><a href="ai-nova.html" class="active">Nova AI</a><div class="sidebar-label">Integrations</div><a href="integrations-overview.html">Overview</a><a href="integrations-meta-ads.html">Meta Ads</a><a href="integrations-shopify.html">Shopify</a></nav>
+<main class="content"><h1>Nova AI</h1>
+<p>Nova AI is Wonderful's built-in AI assistant — it writes briefs, generates ad copy, fetches brand context, and helps you build and launch Meta ads faster.</p>
+<hr />
+<h2>What Nova Can Do</h2>
+<p>Nova AI is aware of your brand context. It reads your Brand Guide, products, and assets before generating anything, so its output is tailored to your brand — not generic.</p>
+<table>
+<thead>
+<tr>
+<th>Capability</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Brief writing</strong></td>
+<td>Turn a prompt into a structured creative brief, pre-filled with brand context</td>
+</tr>
+<tr>
+<td><strong>Script writing</strong></td>
+<td>Generate UGC scripts based on your brief, product, and brand voice</td>
+</tr>
+<tr>
+<td><strong>Ad copy generation</strong></td>
+<td>Write headlines, primary text, and CTAs using your brand guidelines</td>
+</tr>
+<tr>
+<td><strong>Context fetching</strong></td>
+<td>Pull relevant assets, prior winners, and product copy from your library</td>
+</tr>
+<tr>
+<td><strong>Brand QA</strong></td>
+<td>Flag copy that contains banned phrases, missing disclaimers, or tone mismatches</td>
+</tr>
+<tr>
+<td><strong>Ad assembly</strong></td>
+<td>Help build ad sets in the Meta Ads Launcher using your approved templates</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>How Nova Uses Your Brand Data</h2>
+<p>Before generating any content, Nova reads:</p>
+<ol>
+<li><strong>Brand Guide</strong> — Your documented voice, tone, messaging, and visual rules</li>
+<li><strong>Products</strong> — Names, descriptions, and selling points from your Brand Hub</li>
+<li><strong>Brand Assets</strong> — Approved creative files stored in your space</li>
+<li><strong>Prior tasks</strong> — Work history from your space for context and reference</li>
+</ol>
+<p>This is why <a href="/docs/brands/brand-setup#setting-up-the-brand-hub">setting up your Brand Hub</a> matters — the more context you give Nova, the more on-brand its output.</p>
+<hr />
+<h2>Using Nova in Tasks</h2>
+<p>Nova is available from within any task brief. Click the Nova AI button in the brief editor to:</p>
+<ul>
+<li><strong>Generate a brief</strong> — Describe what you need and Nova drafts a full creative brief</li>
+<li><strong>Generate copy variants</strong> — Get multiple headline and body copy options based on the brief</li>
+<li><strong>Fetch context</strong> — Pull relevant assets and prior work from your library into the brief</li>
+</ul>
+<hr />
+<h2>Ad Copy Generation</h2>
+<p>Nova can generate Meta ad copy directly in the <strong>Meta Ads Launcher</strong>:</p>
+<ol>
+<li>Open the Meta Ads Launcher in your space</li>
+<li>Click the Nova AI button in the Headlines or Primary Text field</li>
+<li>Describe the campaign goal or product</li>
+<li>Nova generates copy options based on your Brand Guide</li>
+</ol>
+<p>You can generate multiple variants and select the ones that work best.</p>
+<hr />
+<h2>Brand QA</h2>
+<p>Before launching ads, Nova can review your copy against your Brand Guide:</p>
+<ul>
+<li>Flag banned phrases or competitor mentions</li>
+<li>Check for required disclaimers or legal language</li>
+<li>Identify tone mismatches with your documented brand voice</li>
+</ul>
+<p>Nova QA runs within the ad launcher and in task briefs.</p>
+<hr />
+<h2>Frequently Asked Questions</h2>
+<details>
+<summary>Does Nova AI work without a Brand Guide?</summary>
+
+Yes, but the output will be generic. Nova works best when your Brand Guide is documented with voice, tone, messaging, and usage rules. See [Brand Guidelines](/docs/brands/brand-guidelines) for setup instructions.
+
+</details>
+
+<details>
+<summary>Is Nova AI content generation included in all plans?</summary>
+
+Nova AI availability may vary by plan. See [usewonderful.com/pricing](https://www.usewonderful.com/pricing) for current plan details.
+
+</details>
+
+<details>
+<summary>Can Nova AI generate images?</summary>
+
+Nova AI is focused on copy and brief writing. Image generation is not currently available.
+
+</details>
+
+<details>
+<summary>Does Nova AI learn from my team's feedback?</summary>
+
+Nova reads your Brand Guide and space content, but does not learn from individual feedback or conversations over time. Keep your Brand Guide updated to improve Nova's output.
+
+</details></main>
+</div>
+</body>
+</html>

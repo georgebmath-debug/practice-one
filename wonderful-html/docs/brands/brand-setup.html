@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand Setup — Wonderful Docs</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #1c1917; background: #f6f7f1; }
+a { color: #3d7a72; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.header { background: #062625; color: white; padding: 16px 32px; display: flex; align-items: center; gap: 12px; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.3); }
+.header a { color: white; font-weight: 700; font-size: 1.1rem; }
+.layout { display: flex; min-height: calc(100vh - 56px); }
+.sidebar { width: 260px; min-width: 260px; background: white; border-right: 1px solid #e5e7eb; padding: 24px 0; overflow-y: auto; position: sticky; top: 56px; height: calc(100vh - 56px); }
+.sidebar-section { margin-bottom: 8px; }
+.sidebar-section-title { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #9ca3af; padding: 12px 20px 6px; }
+.sidebar a { display: block; padding: 6px 20px; font-size: 0.9rem; color: #374151; border-left: 3px solid transparent; }
+.sidebar a:hover { background: #f6f7f1; color: #062625; text-decoration: none; }
+.sidebar a.active { color: #062625; font-weight: 600; border-left-color: #3d7a72; background: #f0faf9; }
+.content { flex: 1; padding: 48px 56px; max-width: 880px; }
+.content h1 { font-size: 2rem; font-weight: 700; border-bottom: 2px solid #e5e7eb; padding-bottom: 12px; margin-bottom: 24px; }
+.content h2 { font-size: 1.4rem; font-weight: 600; margin-top: 40px; margin-bottom: 16px; }
+.content h3 { font-size: 1.1rem; font-weight: 600; margin-top: 28px; margin-bottom: 12px; color: #374151; }
+.content h4 { font-size: 1rem; font-weight: 600; margin-top: 20px; margin-bottom: 8px; }
+.content p { margin-bottom: 16px; line-height: 1.75; }
+.content ul, .content ol { margin: 0 0 16px 24px; line-height: 1.75; }
+.content li { margin-bottom: 6px; }
+.content hr { border: none; border-top: 1px solid #e5e7eb; margin: 40px 0; }
+.content strong { font-weight: 600; }
+.content table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 0.95rem; }
+.content th { background: #f6f7f1; font-weight: 600; padding: 10px 16px; border: 1px solid #e5e7eb; text-align: left; }
+.content td { padding: 10px 16px; border: 1px solid #e5e7eb; vertical-align: top; }
+.content tr:nth-child(even) td { background: #fafafa; }
+.content code { background: #f3f4f6; border-radius: 4px; padding: 2px 6px; font-size: 0.875em; color: #1f2937; font-family: "SF Mono", Consolas, monospace; }
+.content pre { background: #1f2937; color: #e5e7eb; border-radius: 8px; padding: 20px; overflow-x: auto; margin: 24px 0; }
+.content pre code { background: none; padding: 0; color: #e5e7eb; }
+.content blockquote { border-left: 4px solid #3d7a72; background: #f0faf9; margin: 24px 0; padding: 14px 20px; border-radius: 0 8px 8px 0; }
+.content blockquote p { margin: 0; color: #065f46; font-size: 0.95rem; }
+.content details { border: 1px solid #e5e7eb; border-radius: 8px; margin: 10px 0; overflow: hidden; }
+.content summary { padding: 14px 20px; font-weight: 500; cursor: pointer; background: #fafafa; list-style: none; }
+.content summary::-webkit-details-marker { display: none; }
+.content summary::after { content: " +"; float: right; color: #6b7280; font-weight: 300; }
+.content details[open] summary::after { content: " −"; }
+.content details[open] summary { border-bottom: 1px solid #e5e7eb; }
+.content details > *:not(summary) { padding: 14px 20px; }
+.content details p:last-child { margin-bottom: 0; }
+</style>
+</head>
+<body>
+<header class="header">
+  <a href="file:////home/claude/wonderful-html2/index.html">Wonderful Docs</a>
+</header>
+<div class="layout">
+  <nav class="sidebar">    <div class="sidebar-section">
+      <div class="sidebar-section-title">Getting Started</div>
+      <a href="file:////home/claude/wonderful-html2/docs/getting-started/intro.html" class="">Introduction</a>
+      <a href="file:////home/claude/wonderful-html2/docs/getting-started/account-setup.html" class="">Account Setup</a>
+      <a href="file:////home/claude/wonderful-html2/docs/getting-started/user-management.html" class="">User Management</a>
+      <a href="file:////home/claude/wonderful-html2/docs/getting-started/account-security.html" class="">Account Security</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">Brands & Spaces</div>
+      <a href="file:////home/claude/wonderful-html2/docs/brands/brand-setup.html" class="active">Brand Setup</a>
+      <a href="file:////home/claude/wonderful-html2/docs/brands/brand-guidelines.html" class="">Brand Guidelines</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">Assets</div>
+      <a href="file:////home/claude/wonderful-html2/docs/assets/library.html" class="">Asset Library</a>
+      <a href="file:////home/claude/wonderful-html2/docs/assets/organization.html" class="">Organizing Assets</a>
+      <a href="file:////home/claude/wonderful-html2/docs/assets/sharing.html" class="">Sharing Assets</a>
+      <a href="file:////home/claude/wonderful-html2/docs/assets/brand-assets.html" class="">Brand Assets</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">Workflow</div>
+      <a href="file:////home/claude/wonderful-html2/docs/workflow/overview.html" class="">Workflow Overview</a>
+      <a href="file:////home/claude/wonderful-html2/docs/workflow/tasks.html" class="">Tasks & Projects</a>
+      <a href="file:////home/claude/wonderful-html2/docs/workflow/approvals.html" class="">Reviews & Approvals</a>
+      <a href="file:////home/claude/wonderful-html2/docs/workflow/automation.html" class="">Notifications</a>
+      <a href="file:////home/claude/wonderful-html2/docs/workflow/tables.html" class="">Tables</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">AI</div>
+      <a href="file:////home/claude/wonderful-html2/docs/ai/nova-ai.html" class="">Nova AI</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">Integrations</div>
+      <a href="file:////home/claude/wonderful-html2/docs/integrations/overview.html" class="">Overview</a>
+      <a href="file:////home/claude/wonderful-html2/docs/integrations/meta-ads.html" class="">Meta Ads</a>
+      <a href="file:////home/claude/wonderful-html2/docs/integrations/shopify.html" class="">Shopify</a>
+    </div>
+</nav>
+  <main class="content"><h1>Brand Setup</h1>
+<p>Create and configure spaces in Wonderful. Each brand or client gets its own space with separate assets, workflows, guidelines, products, and Meta ad tools.</p>
+<hr />
+<h2>Why Spaces = Brands</h2>
+<p>In Wonderful, every brand or client is a <strong>space</strong>. Spaces are the primary organizational unit — they're how you separate client work at an agency, or sub-brands within a company.</p>
+<p>Everything scoped to a brand — its assets, tasks, guidelines, ad tools, and AI context — lives within its space. This architecture means:</p>
+<ul>
+<li><strong>Complete separation</strong> — Client A never sees Client B's assets, campaigns, or guidelines</li>
+<li><strong>Correct AI context</strong> — Nova AI automatically references the right brand's guidelines and assets</li>
+<li><strong>Clean reporting</strong> — Activity and progress are tracked per space</li>
+<li><strong>Flexible membership</strong> — A person can work across multiple spaces from a single login</li>
+<li><strong>Cross-org collaboration</strong> — An agency can share a client's space with the client themselves</li>
+</ul>
+<hr />
+<h2>How Many Spaces Do You Need?</h2>
+<p><strong>For agencies:</strong> Create one space per client. Each client's assets, tasks, guidelines, and ad tools stay fully separate.</p>
+<p><strong>For in-house teams:</strong> Start with a single space for your brand. Add more spaces later when you need to collaborate with an external agency, create separation between internal teams (e.g., "Email" and "Paid Social"), or run a distinct sub-brand.</p>
+<p>There's no pressure to structure everything upfront — start simple and add spaces when the need is clear.</p>
+<hr />
+<h2>Creating a Space</h2>
+<ol>
+<li>From the left sidebar, click the <strong>+</strong> icon next to <strong>Spaces</strong></li>
+<li>Enter the brand name</li>
+<li>Choose a color for quick visual identification</li>
+<li>Click <strong>Create</strong></li>
+</ol>
+<p>The space is created and you're taken to its home, ready to add content and members.</p>
+<hr />
+<h2>Space Roles</h2>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>What they can do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Space Admin</strong></td>
+<td>Full control: settings, members, Brand Hub, integrations, all content</td>
+</tr>
+<tr>
+<td><strong>Space Member</strong></td>
+<td>Create and edit tasks, upload and manage assets, create and launch ads, comment</td>
+</tr>
+<tr>
+<td><strong>Space Viewer</strong></td>
+<td>View-only — see assets and tasks, leave comments, no editing</td>
+</tr>
+</tbody>
+</table>
+<p>Assign roles based on each person's involvement with the brand. Clients should typically be <strong>Viewers</strong>. Media buyers and designers should be <strong>Members</strong>.</p>
+<blockquote>
+<p>See <a href="/docs/getting-started/user-management">User Management</a> for full instructions on inviting members and managing access.</p>
+</blockquote>
+<hr />
+<h2>Setting Up the Brand Hub</h2>
+<p>The <strong>Brand Hub</strong> is the space's home for brand identity, products, and pages. It gives context to every task and AI interaction within the space.</p>
+<p>To create a Brand Hub:</p>
+<ol>
+<li>In the space sidebar, click <strong>Add new</strong></li>
+<li>Select <strong>Brand Hub</strong></li>
+<li>Enter the brand name and URL</li>
+<li>Optionally upload a Brand Style Guide PDF or image</li>
+<li>Click <strong>Create Brand Hub</strong></li>
+</ol>
+<p>The Brand Hub is created with four sections:</p>
+<h3>Brand Guide</h3>
+<p>A rich text document where you document the brand's visual identity, voice, messaging, and usage rules. This is what Nova AI reads when generating content.</p>
+<blockquote>
+<p>See <a href="/docs/brands/brand-guidelines">Brand Guidelines</a> for full setup instructions.</p>
+</blockquote>
+<h3>Products</h3>
+<p>A table where you add the brand's products with names, descriptions, selling points, and images. Products are linked to tasks and ad campaigns so Wonderful and Nova AI know which product a campaign is about.</p>
+<ol>
+<li>Click <strong>Brand Hub → Products</strong></li>
+<li>Click <strong>Add row</strong> or click into an existing row</li>
+<li>Fill in Name, Description, and Selling Points</li>
+<li>Add product images via the Image column</li>
+</ol>
+<h3>Landing Pages</h3>
+<p>A table where you add the brand's landing page URLs. Landing pages appear as options when configuring Meta ads — no copy-pasting URLs.</p>
+<ol>
+<li>Click <strong>Brand Hub → Landing Pages</strong></li>
+<li>Click <strong>Add row</strong></li>
+<li>Enter the URL and a description</li>
+<li>Set status (Draft, Live, Archived)</li>
+</ol>
+<h3>Brand Assets</h3>
+<p>A board for storing brand-specific files — logos, fonts, brand photography, and approved creative. Assets uploaded here are tagged to the brand and available to Nova AI.</p>
+<hr />
+<h2>Connecting Tools to a Space</h2>
+<p>Each space can have its own set of tools accessible from the sidebar.</p>
+<p>To add the <strong>Meta Ads Launcher</strong>:</p>
+<ol>
+<li>Click <strong>Add new</strong> in the space sidebar</li>
+<li>Select <strong>Tool</strong></li>
+<li>Choose <strong>Meta Ads Launcher</strong></li>
+<li>Click <strong>Add Tool</strong></li>
+</ol>
+<p>The Meta Ads Launcher appears in the space sidebar. You'll configure the linked ad account within the launcher settings.</p>
+<blockquote>
+<p>Full guide: <a href="/docs/integrations/meta-ads">Meta Ads Integration</a></p>
+</blockquote>
+<hr />
+<h2>Agency–Brand Collaboration</h2>
+<p>Agencies can share a space directly with brand clients so they can review work, leave comments, and approve assets — without seeing any other client's work.</p>
+<p><strong>How it works:</strong></p>
+<ol>
+<li>Create a space for the client (e.g., "Acme — Client Space")</li>
+<li>Go to <strong>Space Members</strong> and invite the client's email with a <strong>Viewer</strong> role</li>
+<li>The client joins Wonderful (free) and sees only that space</li>
+</ol>
+<p>The client can view all assets and tasks, leave comments, and approve work. They cannot see your internal spaces, other clients' spaces, or workspace settings.</p>
+<hr />
+<h2>Multi-Brand Management</h2>
+<p>For agencies managing many clients, here's the recommended workspace structure:</p>
+<pre><code>Workspace: Acme Agency
+├── Space: Client A (Private)          ← agency-only work
+├── Space: Client A — Shared (Private) ← shared with client
+├── Space: Client B (Private)
+└── Space: Internal (Workspace-wide)
+</code></pre>
+<p><strong>Tips:</strong>
+- Assign colors based on each client's brand colors for fast visual identification
+- Use consistent naming: "Client Name" rather than "Project Name" (clients outlive projects)
+- Keep a separate shared space per client if you need internal-only work areas
+- Remove members promptly when client relationships end</p>
+<hr />
+<h2>Frequently Asked Questions</h2>
+<details>
+<summary>What's the difference between a workspace and a space?</summary>
+
+**Workspace** is your whole organization — it contains all your spaces, members, billing, and integrations. **Spaces** are brands or clients within the workspace. Most settings happen at the workspace level; most daily work happens at the space level.
+
+</details>
+
+<details>
+<summary>Can I rename a space after creating it?</summary>
+
+Yes. Go to **Space Settings → General** and edit the name.
+
+</details>
+
+<details>
+<summary>Can one person be in multiple spaces?</summary>
+
+Yes. Workspace members can belong to as many spaces as needed and see each space in the sidebar.
+
+</details>
+
+<details>
+<summary>Is there a limit on how many spaces I can create?</summary>
+
+No limit on space count. Contact [support@usewonderful.com](mailto:support@usewonderful.com) if you're managing a very large number of brands.
+
+</details>
+
+<details>
+<summary>Can clients log into Wonderful and see their work?</summary>
+
+Yes. Invite them into their brand's shared space as Viewers. They'll see only that space's content and can leave comments. Alternatively, use public review links for one-off reviews without giving them any Wonderful access.
+
+</details></main>
+</div>
+</body>
+</html>

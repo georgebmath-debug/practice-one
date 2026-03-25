@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tasks & Projects — Wonderful Docs</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #1c1917; background: #f6f7f1; }
+a { color: #3d7a72; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.header { background: #062625; color: white; padding: 16px 32px; display: flex; align-items: center; gap: 12px; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.3); }
+.header a { color: white; font-weight: 700; font-size: 1.1rem; }
+.layout { display: flex; min-height: calc(100vh - 56px); }
+.sidebar { width: 260px; min-width: 260px; background: white; border-right: 1px solid #e5e7eb; padding: 24px 0; overflow-y: auto; position: sticky; top: 56px; height: calc(100vh - 56px); }
+.sidebar-section { margin-bottom: 8px; }
+.sidebar-section-title { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #9ca3af; padding: 12px 20px 6px; }
+.sidebar a { display: block; padding: 6px 20px; font-size: 0.9rem; color: #374151; border-left: 3px solid transparent; }
+.sidebar a:hover { background: #f6f7f1; color: #062625; text-decoration: none; }
+.sidebar a.active { color: #062625; font-weight: 600; border-left-color: #3d7a72; background: #f0faf9; }
+.content { flex: 1; padding: 48px 56px; max-width: 880px; }
+.content h1 { font-size: 2rem; font-weight: 700; border-bottom: 2px solid #e5e7eb; padding-bottom: 12px; margin-bottom: 24px; }
+.content h2 { font-size: 1.4rem; font-weight: 600; margin-top: 40px; margin-bottom: 16px; }
+.content h3 { font-size: 1.1rem; font-weight: 600; margin-top: 28px; margin-bottom: 12px; color: #374151; }
+.content h4 { font-size: 1rem; font-weight: 600; margin-top: 20px; margin-bottom: 8px; }
+.content p { margin-bottom: 16px; line-height: 1.75; }
+.content ul, .content ol { margin: 0 0 16px 24px; line-height: 1.75; }
+.content li { margin-bottom: 6px; }
+.content hr { border: none; border-top: 1px solid #e5e7eb; margin: 40px 0; }
+.content strong { font-weight: 600; }
+.content table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 0.95rem; }
+.content th { background: #f6f7f1; font-weight: 600; padding: 10px 16px; border: 1px solid #e5e7eb; text-align: left; }
+.content td { padding: 10px 16px; border: 1px solid #e5e7eb; vertical-align: top; }
+.content tr:nth-child(even) td { background: #fafafa; }
+.content code { background: #f3f4f6; border-radius: 4px; padding: 2px 6px; font-size: 0.875em; color: #1f2937; font-family: "SF Mono", Consolas, monospace; }
+.content pre { background: #1f2937; color: #e5e7eb; border-radius: 8px; padding: 20px; overflow-x: auto; margin: 24px 0; }
+.content pre code { background: none; padding: 0; color: #e5e7eb; }
+.content blockquote { border-left: 4px solid #3d7a72; background: #f0faf9; margin: 24px 0; padding: 14px 20px; border-radius: 0 8px 8px 0; }
+.content blockquote p { margin: 0; color: #065f46; font-size: 0.95rem; }
+.content details { border: 1px solid #e5e7eb; border-radius: 8px; margin: 10px 0; overflow: hidden; }
+.content summary { padding: 14px 20px; font-weight: 500; cursor: pointer; background: #fafafa; list-style: none; }
+.content summary::-webkit-details-marker { display: none; }
+.content summary::after { content: " +"; float: right; color: #6b7280; font-weight: 300; }
+.content details[open] summary::after { content: " −"; }
+.content details[open] summary { border-bottom: 1px solid #e5e7eb; }
+.content details > *:not(summary) { padding: 14px 20px; }
+.content details p:last-child { margin-bottom: 0; }
+</style>
+</head>
+<body>
+<header class="header">
+  <a href="file:////home/claude/wonderful-html2/index.html">Wonderful Docs</a>
+</header>
+<div class="layout">
+  <nav class="sidebar">    <div class="sidebar-section">
+      <div class="sidebar-section-title">Getting Started</div>
+      <a href="file:////home/claude/wonderful-html2/docs/getting-started/intro.html" class="">Introduction</a>
+      <a href="file:////home/claude/wonderful-html2/docs/getting-started/account-setup.html" class="">Account Setup</a>
+      <a href="file:////home/claude/wonderful-html2/docs/getting-started/user-management.html" class="">User Management</a>
+      <a href="file:////home/claude/wonderful-html2/docs/getting-started/account-security.html" class="">Account Security</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">Brands & Spaces</div>
+      <a href="file:////home/claude/wonderful-html2/docs/brands/brand-setup.html" class="">Brand Setup</a>
+      <a href="file:////home/claude/wonderful-html2/docs/brands/brand-guidelines.html" class="">Brand Guidelines</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">Assets</div>
+      <a href="file:////home/claude/wonderful-html2/docs/assets/library.html" class="">Asset Library</a>
+      <a href="file:////home/claude/wonderful-html2/docs/assets/organization.html" class="">Organizing Assets</a>
+      <a href="file:////home/claude/wonderful-html2/docs/assets/sharing.html" class="">Sharing Assets</a>
+      <a href="file:////home/claude/wonderful-html2/docs/assets/brand-assets.html" class="">Brand Assets</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">Workflow</div>
+      <a href="file:////home/claude/wonderful-html2/docs/workflow/overview.html" class="">Workflow Overview</a>
+      <a href="file:////home/claude/wonderful-html2/docs/workflow/tasks.html" class="active">Tasks & Projects</a>
+      <a href="file:////home/claude/wonderful-html2/docs/workflow/approvals.html" class="">Reviews & Approvals</a>
+      <a href="file:////home/claude/wonderful-html2/docs/workflow/automation.html" class="">Notifications</a>
+      <a href="file:////home/claude/wonderful-html2/docs/workflow/tables.html" class="">Tables</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">AI</div>
+      <a href="file:////home/claude/wonderful-html2/docs/ai/nova-ai.html" class="">Nova AI</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">Integrations</div>
+      <a href="file:////home/claude/wonderful-html2/docs/integrations/overview.html" class="">Overview</a>
+      <a href="file:////home/claude/wonderful-html2/docs/integrations/meta-ads.html" class="">Meta Ads</a>
+      <a href="file:////home/claude/wonderful-html2/docs/integrations/shopify.html" class="">Shopify</a>
+    </div>
+</nav>
+  <main class="content"><h1>Tasks &amp; Projects</h1>
+<p>Tasks are the core unit of work in Wonderful. Every campaign, ad creative, or content piece gets its own task — holding the brief, assets, feedback, and ad configuration in one place.</p>
+<hr />
+<h2>Creating a Task Board</h2>
+<p>Before creating tasks, you need a task board:</p>
+<ol>
+<li>In the space sidebar, click <strong>Add new</strong></li>
+<li>Select <strong>Tasks</strong></li>
+<li>A new task board is created with three default columns: <strong>To Do</strong>, <strong>In Progress</strong>, <strong>Done</strong></li>
+</ol>
+<p>You can create multiple task boards in a space — for example, one per campaign or one per content type.</p>
+<hr />
+<h2>Creating a Task</h2>
+<p>Click <strong>+ Add Task</strong> in the top-right of any task board, or click <strong>+ New</strong> at the bottom of any column.</p>
+<p>A dialog appears with:
+- <strong>Task name</strong> — Name it after the deliverable (e.g., "Air Max 90 Hero Video")
+- <strong>Status</strong> — Which phase this task starts in
+- <strong>Assignee</strong> — Who's responsible
+- <strong>Due date</strong> — When it's needed</p>
+<p>Click <strong>Create Task</strong> and the task appears on the board.</p>
+<hr />
+<h2>The Task Detail View</h2>
+<p>Click any task card to open the detail view.</p>
+<p>The task detail has three main areas:</p>
+<p><strong>Left — Brief editor</strong>
+A rich text document where the brief lives. Write what needs to be made, why, for whom, and any specific requirements. Click "apply a template" to use a brief template.</p>
+<p><strong>Right — Properties panel</strong>
+- Status (drag the task to a new column or change it here)
+- Assignee
+- Due date
+- Any custom fields your team has configured</p>
+<p><strong>Right — Resources</strong>
+Files automatically attached to the task — the brief doc and a resources board for uploaded assets.</p>
+<p><strong>Right — Activity feed</strong>
+A log of every action taken on the task: creation, phase changes, comments, asset uploads.</p>
+<hr />
+<h2>Adding Assets to a Task</h2>
+<p>Assets can be attached to a task in three ways:</p>
+<ol>
+<li><strong>Upload directly</strong> — Drag and drop files onto the task's resources area</li>
+<li><strong>Paste a link</strong> — Paste a Figma, Frame.io, or Google Drive URL — Wonderful fetches the file automatically</li>
+<li><strong>Add from library</strong> — Link an existing asset from your space's library</li>
+</ol>
+<p>All assets attached to a task remain in the Asset Library permanently, even if the task is archived.</p>
+<hr />
+<h2>Moving Tasks Through Phases</h2>
+<p>Drag a task card from one column to another to change its status. You can also change the status from within the task detail view using the Status field in the Properties panel.</p>
+<p>Every phase change is recorded in the activity log with a timestamp.</p>
+<hr />
+<h2>Customizing Phases</h2>
+<p>To rename or add phases to a task board:</p>
+<ol>
+<li>Click the <strong>...</strong> menu on any column header to rename or delete it</li>
+<li>Click <strong>+ Add column</strong> (or the <strong>+</strong> next to the last column) to add a new phase</li>
+</ol>
+<hr />
+<h2>Viewing Tasks</h2>
+<p>Switch between views using the view selector at the top of the task board:</p>
+<ul>
+<li><strong>Default (Kanban)</strong> — Columns by phase, cards showing task name and assignee</li>
+<li><strong>Table</strong> — All tasks in a spreadsheet-style list with sortable columns</li>
+</ul>
+<hr />
+<h2>Frequently Asked Questions</h2>
+<details>
+<summary>Can I assign a task to multiple people?</summary>
+
+Each task has one primary assignee. Use comments and @mentions to involve additional teammates.
+
+</details>
+
+<details>
+<summary>Can I link a task to a product?</summary>
+
+Yes. From the task detail view, you can link the task to a product from your Brand Hub. This gives Nova AI and the Meta Ads Launcher context about which product the campaign is for.
+
+</details>
+
+<details>
+<summary>Can I duplicate a task?</summary>
+
+Yes. Click the **...** menu on any task card and select Duplicate.
+
+</details>
+
+<details>
+<summary>Is there a way to see all tasks across multiple spaces?</summary>
+
+Use the search bar (Cmd/Ctrl + K) to search tasks across your entire workspace.
+
+</details></main>
+</div>
+</body>
+</html>

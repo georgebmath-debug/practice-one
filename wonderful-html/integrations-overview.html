@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Integrations Overview — Wonderful Docs</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1c1917;background:#f6f7f1}
+a{color:#3d7a72;text-decoration:none}
+a:hover{text-decoration:underline}
+.header{background:#062625;color:white;padding:16px 32px;display:flex;align-items:center;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.header a{color:white;font-weight:700;font-size:1.15rem;letter-spacing:-.01em}
+.layout{display:flex;min-height:calc(100vh - 56px)}
+.sidebar{width:256px;min-width:256px;background:white;border-right:1px solid #e5e7eb;padding:20px 0;overflow-y:auto;position:sticky;top:56px;height:calc(100vh - 56px)}
+.sidebar-label{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#9ca3af;padding:14px 20px 5px}
+.sidebar a{display:block;padding:6px 20px;font-size:.875rem;color:#4b5563;border-left:3px solid transparent}
+.sidebar a:hover{background:#f6f7f1;color:#062625;text-decoration:none}
+.sidebar a.active{color:#062625;font-weight:600;border-left-color:#3d7a72;background:#f0faf9}
+.content{flex:1;padding:48px 60px;max-width:860px;line-height:1.75}
+.content h1{font-size:2rem;font-weight:700;border-bottom:2px solid #e5e7eb;padding-bottom:12px;margin-bottom:28px}
+.content h2{font-size:1.35rem;font-weight:600;margin-top:40px;margin-bottom:14px}
+.content h3{font-size:1.05rem;font-weight:600;margin-top:28px;margin-bottom:10px;color:#374151}
+.content h4{font-size:1rem;font-weight:600;margin-top:20px;margin-bottom:8px;color:#374151}
+.content p{margin-bottom:16px}
+.content ul,.content ol{margin:0 0 16px 24px}
+.content li{margin-bottom:5px}
+.content hr{border:none;border-top:1px solid #e5e7eb;margin:40px 0}
+.content strong{font-weight:600}
+.content table{width:100%;border-collapse:collapse;margin:24px 0;font-size:.95rem}
+.content th{background:#f6f7f1;font-weight:600;padding:10px 16px;border:1px solid #e5e7eb;text-align:left}
+.content td{padding:10px 16px;border:1px solid #e5e7eb;vertical-align:top}
+.content tr:nth-child(even) td{background:#fafafa}
+.content code{background:#f3f4f6;border-radius:4px;padding:2px 6px;font-size:.875em;color:#1f2937;font-family:"SF Mono",Consolas,monospace}
+.content pre{background:#1f2937;color:#e5e7eb;border-radius:8px;padding:20px;overflow-x:auto;margin:24px 0}
+.content pre code{background:none;padding:0;color:#e5e7eb}
+.content blockquote{border-left:4px solid #3d7a72;background:#f0faf9;margin:24px 0;padding:14px 20px;border-radius:0 8px 8px 0}
+.content blockquote p{margin:0;color:#065f46;font-size:.95rem}
+.content details{border:1px solid #e5e7eb;border-radius:8px;margin:10px 0;overflow:hidden}
+.content summary{padding:14px 20px;font-weight:500;cursor:pointer;background:#fafafa;list-style:none}
+.content summary::-webkit-details-marker{display:none}
+.content summary::after{content:" +";float:right;color:#6b7280;font-weight:300}
+.content details[open] summary::after{content:" −"}
+.content details[open] summary{border-bottom:1px solid #e5e7eb}
+.content details>*:not(summary){padding:14px 20px}
+.content details p:last-child{margin-bottom:0}
+</style>
+</head>
+<body>
+<header class="header"><a href="index.html">Wonderful Docs</a></header>
+<div class="layout">
+<nav class="sidebar"><div class="sidebar-label">Getting Started</div><a href="getting-started-intro.html">Introduction</a><a href="getting-started-account-setup.html">Account Setup</a><a href="getting-started-user-management.html">User Management</a><a href="getting-started-account-security.html">Account Security</a><div class="sidebar-label">Brands & Spaces</div><a href="brands-brand-setup.html">Brand Setup</a><a href="brands-brand-guidelines.html">Brand Guidelines</a><div class="sidebar-label">Assets</div><a href="assets-library.html">Asset Library</a><a href="assets-organization.html">Organizing Assets</a><a href="assets-sharing.html">Sharing Assets</a><a href="assets-brand-assets.html">Brand Assets</a><div class="sidebar-label">Workflow</div><a href="workflow-overview.html">Workflow Overview</a><a href="workflow-tasks.html">Tasks & Projects</a><a href="workflow-approvals.html">Reviews & Approvals</a><a href="workflow-automation.html">Notifications</a><a href="workflow-tables.html">Tables</a><div class="sidebar-label">AI</div><a href="ai-nova.html">Nova AI</a><div class="sidebar-label">Integrations</div><a href="integrations-overview.html" class="active">Overview</a><a href="integrations-meta-ads.html">Meta Ads</a><a href="integrations-shopify.html">Shopify</a></nav>
+<main class="content"><h1>Integrations Overview</h1>
+<p>Connect Wonderful to the tools your team already uses — ad platforms, communication tools, and creative software.</p>
+<hr />
+<h2>Available Integrations</h2>
+<h3>Meta (required for ad publishing)</h3>
+<p>Connect your Meta Business Manager to launch Facebook and Instagram ads directly from Wonderful's Meta Ads Launcher.</p>
+<blockquote>
+<p><a href="/docs/integrations/meta-ads">Meta Ads Integration →</a></p>
+</blockquote>
+<h3>Slack</h3>
+<p>Route workflow notifications — task assignments, phase changes, comments, and approvals — to your team's Slack channels.</p>
+<p><strong>Setup:</strong>
+1. Go to <strong>Workspace Settings → Integrations</strong>
+2. Click <strong>Connect</strong> next to Slack
+3. Authorize and configure event routing</p>
+<h3>Figma, Frame.io, and Google Drive</h3>
+<p>These integrations work without any setup. Paste a link from any of these tools into a task and Wonderful automatically fetches and stores the file:</p>
+<ul>
+<li><strong>Figma</strong> — Frames, components, and exported assets</li>
+<li><strong>Frame.io</strong> — Video files and review assets</li>
+<li><strong>Google Drive</strong> — Documents, images, and any Drive-hosted file</li>
+</ul>
+<p>The original link is preserved as metadata alongside the stored file.</p>
+<hr />
+<h2>Data Sources (Coming Soon)</h2>
+<p>Wonderful is building integrations to sync performance data from ad and commerce platforms:</p>
+<ul>
+<li>Meta Ads</li>
+<li>TikTok Ads</li>
+<li>Klaviyo</li>
+<li>Shopify</li>
+<li>Yotpo</li>
+<li>Okendo</li>
+<li>Judge.me</li>
+<li>Loox</li>
+</ul>
+<p>These integrations will allow Wonderful to surface performance data alongside your creative — so you can see which assets are driving results without leaving the platform.</p>
+<hr />
+<h2>Shopify</h2>
+<p>Connect your Shopify store to sync your product catalog into the Brand Hub. Products sync automatically, so your ads always reference current pricing, descriptions, and imagery.</p>
+<blockquote>
+<p><a href="/docs/integrations/shopify">Shopify Integration →</a></p>
+</blockquote>
+<hr />
+<h2>All integrations are encrypted and secure</h2>
+<p>Wonderful uses OAuth for all third-party connections. Your credentials are never stored directly — only the tokens needed to interact with connected services.</p>
+<hr />
+<h2>Frequently Asked Questions</h2>
+<details>
+<summary>Can I connect multiple Meta ad accounts?</summary>
+
+Yes. Connect multiple ad accounts and assign each to a different space. See [Meta Ads Integration](/docs/integrations/meta-ads) for details.
+
+</details>
+
+<details>
+<summary>Do integrations work at the workspace level or space level?</summary>
+
+Meta and Slack are connected at the workspace level, then configured per space (each space can link to a different Meta ad account). Figma, Frame.io, and Google Drive work anywhere a link is pasted, with no configuration required.
+
+</details>
+
+<details>
+<summary>What if I need an integration that's not listed?</summary>
+
+Contact [support@usewonderful.com](mailto:support@usewonderful.com) to request an integration.
+
+</details></main>
+</div>
+</body>
+</html>

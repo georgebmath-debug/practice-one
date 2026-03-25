@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meta Ads — Wonderful Docs</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #1c1917; background: #f6f7f1; }
+a { color: #3d7a72; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.header { background: #062625; color: white; padding: 16px 32px; display: flex; align-items: center; gap: 12px; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.3); }
+.header a { color: white; font-weight: 700; font-size: 1.1rem; }
+.layout { display: flex; min-height: calc(100vh - 56px); }
+.sidebar { width: 260px; min-width: 260px; background: white; border-right: 1px solid #e5e7eb; padding: 24px 0; overflow-y: auto; position: sticky; top: 56px; height: calc(100vh - 56px); }
+.sidebar-section { margin-bottom: 8px; }
+.sidebar-section-title { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #9ca3af; padding: 12px 20px 6px; }
+.sidebar a { display: block; padding: 6px 20px; font-size: 0.9rem; color: #374151; border-left: 3px solid transparent; }
+.sidebar a:hover { background: #f6f7f1; color: #062625; text-decoration: none; }
+.sidebar a.active { color: #062625; font-weight: 600; border-left-color: #3d7a72; background: #f0faf9; }
+.content { flex: 1; padding: 48px 56px; max-width: 880px; }
+.content h1 { font-size: 2rem; font-weight: 700; border-bottom: 2px solid #e5e7eb; padding-bottom: 12px; margin-bottom: 24px; }
+.content h2 { font-size: 1.4rem; font-weight: 600; margin-top: 40px; margin-bottom: 16px; }
+.content h3 { font-size: 1.1rem; font-weight: 600; margin-top: 28px; margin-bottom: 12px; color: #374151; }
+.content h4 { font-size: 1rem; font-weight: 600; margin-top: 20px; margin-bottom: 8px; }
+.content p { margin-bottom: 16px; line-height: 1.75; }
+.content ul, .content ol { margin: 0 0 16px 24px; line-height: 1.75; }
+.content li { margin-bottom: 6px; }
+.content hr { border: none; border-top: 1px solid #e5e7eb; margin: 40px 0; }
+.content strong { font-weight: 600; }
+.content table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 0.95rem; }
+.content th { background: #f6f7f1; font-weight: 600; padding: 10px 16px; border: 1px solid #e5e7eb; text-align: left; }
+.content td { padding: 10px 16px; border: 1px solid #e5e7eb; vertical-align: top; }
+.content tr:nth-child(even) td { background: #fafafa; }
+.content code { background: #f3f4f6; border-radius: 4px; padding: 2px 6px; font-size: 0.875em; color: #1f2937; font-family: "SF Mono", Consolas, monospace; }
+.content pre { background: #1f2937; color: #e5e7eb; border-radius: 8px; padding: 20px; overflow-x: auto; margin: 24px 0; }
+.content pre code { background: none; padding: 0; color: #e5e7eb; }
+.content blockquote { border-left: 4px solid #3d7a72; background: #f0faf9; margin: 24px 0; padding: 14px 20px; border-radius: 0 8px 8px 0; }
+.content blockquote p { margin: 0; color: #065f46; font-size: 0.95rem; }
+.content details { border: 1px solid #e5e7eb; border-radius: 8px; margin: 10px 0; overflow: hidden; }
+.content summary { padding: 14px 20px; font-weight: 500; cursor: pointer; background: #fafafa; list-style: none; }
+.content summary::-webkit-details-marker { display: none; }
+.content summary::after { content: " +"; float: right; color: #6b7280; font-weight: 300; }
+.content details[open] summary::after { content: " −"; }
+.content details[open] summary { border-bottom: 1px solid #e5e7eb; }
+.content details > *:not(summary) { padding: 14px 20px; }
+.content details p:last-child { margin-bottom: 0; }
+</style>
+</head>
+<body>
+<header class="header">
+  <a href="file:////home/claude/wonderful-html2/index.html">Wonderful Docs</a>
+</header>
+<div class="layout">
+  <nav class="sidebar">    <div class="sidebar-section">
+      <div class="sidebar-section-title">Getting Started</div>
+      <a href="file:////home/claude/wonderful-html2/docs/getting-started/intro.html" class="">Introduction</a>
+      <a href="file:////home/claude/wonderful-html2/docs/getting-started/account-setup.html" class="">Account Setup</a>
+      <a href="file:////home/claude/wonderful-html2/docs/getting-started/user-management.html" class="">User Management</a>
+      <a href="file:////home/claude/wonderful-html2/docs/getting-started/account-security.html" class="">Account Security</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">Brands & Spaces</div>
+      <a href="file:////home/claude/wonderful-html2/docs/brands/brand-setup.html" class="">Brand Setup</a>
+      <a href="file:////home/claude/wonderful-html2/docs/brands/brand-guidelines.html" class="">Brand Guidelines</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">Assets</div>
+      <a href="file:////home/claude/wonderful-html2/docs/assets/library.html" class="">Asset Library</a>
+      <a href="file:////home/claude/wonderful-html2/docs/assets/organization.html" class="">Organizing Assets</a>
+      <a href="file:////home/claude/wonderful-html2/docs/assets/sharing.html" class="">Sharing Assets</a>
+      <a href="file:////home/claude/wonderful-html2/docs/assets/brand-assets.html" class="">Brand Assets</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">Workflow</div>
+      <a href="file:////home/claude/wonderful-html2/docs/workflow/overview.html" class="">Workflow Overview</a>
+      <a href="file:////home/claude/wonderful-html2/docs/workflow/tasks.html" class="">Tasks & Projects</a>
+      <a href="file:////home/claude/wonderful-html2/docs/workflow/approvals.html" class="">Reviews & Approvals</a>
+      <a href="file:////home/claude/wonderful-html2/docs/workflow/automation.html" class="">Notifications</a>
+      <a href="file:////home/claude/wonderful-html2/docs/workflow/tables.html" class="">Tables</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">AI</div>
+      <a href="file:////home/claude/wonderful-html2/docs/ai/nova-ai.html" class="">Nova AI</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">Integrations</div>
+      <a href="file:////home/claude/wonderful-html2/docs/integrations/overview.html" class="">Overview</a>
+      <a href="file:////home/claude/wonderful-html2/docs/integrations/meta-ads.html" class="active">Meta Ads</a>
+      <a href="file:////home/claude/wonderful-html2/docs/integrations/shopify.html" class="">Shopify</a>
+    </div>
+</nav>
+  <main class="content"><h1>Meta Ads Integration</h1>
+<p>Connect Wonderful to Meta Business Manager and launch Facebook and Instagram ads directly from your approved creative — no downloading, re-uploading, or switching to Ads Manager.</p>
+<hr />
+<h2>What the Integration Does</h2>
+<p>Once connected, the Meta Ads Launcher lets you:</p>
+<ul>
+<li>Select a campaign and ad set from your linked Meta account</li>
+<li>Load approved assets from your Wonderful boards</li>
+<li>Write or generate ad copy (headlines, primary text, description, CTA)</li>
+<li>Set destination URLs with UTM parameters</li>
+<li>Configure Facebook Page and Instagram account</li>
+<li>Preview ads across placements before publishing</li>
+<li>Launch ads directly to Meta's API — paused by default for final review</li>
+</ul>
+<p>All launched ads are linked back to the originating task, so you always know which creative produced which ad.</p>
+<hr />
+<h2>Prerequisites</h2>
+<p>Before setting up the integration:</p>
+<ul>
+<li>You must have <strong>Admin access</strong> to a Meta Business Manager account</li>
+<li>Your Meta Business Manager must have at least one active ad account with a payment method on file</li>
+<li>You must be a <strong>Workspace Admin</strong> in Wonderful</li>
+</ul>
+<hr />
+<h2>Step 1: Connect Meta Business Manager</h2>
+<ol>
+<li>Go to <strong>Workspace Settings → Integrations</strong></li>
+<li>Click <strong>Connect</strong> next to Meta</li>
+<li>Authorize with your Facebook account — Meta will prompt you to grant Wonderful access</li>
+<li>Select which ad accounts to connect</li>
+</ol>
+<hr />
+<h2>Step 2: Add the Meta Ads Launcher to a Space</h2>
+<p>Each space that runs Meta ads needs its own Launcher tool:</p>
+<ol>
+<li>In the space sidebar, click <strong>Add new</strong></li>
+<li>Select <strong>Tool</strong></li>
+<li>Choose <strong>Meta Ads Launcher</strong></li>
+<li>Click <strong>Add Tool</strong></li>
+</ol>
+<p>The Launcher appears in the space sidebar. Configure it by clicking <strong>...</strong> and selecting <strong>Settings</strong>.</p>
+<hr />
+<h2>Step 3: Configure the Launcher</h2>
+<p>In the Launcher settings:</p>
+<ol>
+<li><strong>Link your ad account</strong> — Click <strong>+ Add ad account</strong> and select the Meta ad account for this brand</li>
+<li><strong>Link a copy well table</strong> (optional) — Connect a table of approved copy for the launcher to pull from</li>
+<li><strong>Link landing page tables</strong> (optional) — Connect a table of landing pages so URLs are available in the launcher</li>
+</ol>
+<hr />
+<h2>Step 4: Launch Your First Ad</h2>
+<p>Open the <strong>Meta Ads Launcher</strong> from the space sidebar.</p>
+<p><strong>Configure the ad:</strong></p>
+<ol>
+<li><strong>Ad Account</strong> — Select the linked ad account</li>
+<li><strong>Ad Sets</strong> — Choose which ad set to launch into</li>
+<li><strong>Ad Type</strong> — Image/Video (select based on your creative)</li>
+<li><strong>FB Page / Instagram</strong> — Select the Facebook Page and Instagram account</li>
+<li><strong>Load Media</strong> — Click to load approved assets from your Wonderful boards</li>
+<li><strong>Headlines</strong> — Enter up to 5 headline variants, or generate with Nova AI</li>
+<li><strong>Primary Text</strong> — Enter up to 5 body copy variants</li>
+<li><strong>Description</strong> — Optional description text</li>
+<li><strong>Landing Page</strong> — Select from your linked landing pages or enter a URL</li>
+<li><strong>CTA</strong> — Select the call-to-action button (Learn More, Shop Now, etc.)</li>
+<li><strong>URL Params</strong> — Add UTM parameters (e.g., <code>utm_source=meta&amp;utm_campaign=summer</code>)</li>
+<li><strong>Ad Name Template</strong> — Configure naming using variables like <code>{task_name}-{date}-{ad_id}</code></li>
+</ol>
+<p>Once configured, click <strong>Launch</strong>. Ads are submitted to Meta <strong>paused by default</strong> — review them in Ads Manager before activating.</p>
+<hr />
+<h2>Templates</h2>
+<p>Save launcher configurations as <strong>Templates</strong> to reuse ad structures across campaigns:</p>
+<ol>
+<li>Configure an ad in the launcher</li>
+<li>Click <strong>Copy Template</strong> and save it</li>
+<li>Apply the template to future ads to pre-fill the configuration</li>
+</ol>
+<p>Templates are available from the <strong>Templates</strong> section in the launcher sidebar.</p>
+<hr />
+<h2>Launch History</h2>
+<p>The <strong>History</strong> section of the launcher shows all ads previously launched from this space, with links back to the originating task.</p>
+<hr />
+<h2>Frequently Asked Questions</h2>
+<details>
+<summary>Do ads launch live or paused?</summary>
+
+Ads are submitted to Meta **paused by default**. You must activate them manually in Meta Ads Manager after reviewing.
+
+</details>
+
+<details>
+<summary>Can I connect multiple Meta ad accounts to one space?</summary>
+
+Each space is linked to one primary Meta ad account. To run ads across multiple accounts, use multiple spaces.
+
+</details>
+
+<details>
+<summary>What Meta ad formats are supported?</summary>
+
+The launcher supports image and video ads for Facebook Feed, Instagram Feed, Stories, and Reels. Dynamic formats like Carousel are on the roadmap.
+
+</details>
+
+<details>
+<summary>Meta says it can't find my ad account — what do I do?</summary>
+
+Make sure the Facebook account you used to authorize Wonderful has Admin access to the Business Manager that owns the ad account. If the issue persists, contact [support@usewonderful.com](mailto:support@usewonderful.com).
+
+</details>
+
+<details>
+<summary>Is there a payment method required on my Meta account?</summary>
+
+Yes. Meta requires a payment method on your ad account before ads can be submitted. Wonderful cannot bypass this requirement.
+
+</details></main>
+</div>
+</body>
+</html>

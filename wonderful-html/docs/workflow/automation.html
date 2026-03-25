@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notifications — Wonderful Docs</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #1c1917; background: #f6f7f1; }
+a { color: #3d7a72; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.header { background: #062625; color: white; padding: 16px 32px; display: flex; align-items: center; gap: 12px; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.3); }
+.header a { color: white; font-weight: 700; font-size: 1.1rem; }
+.layout { display: flex; min-height: calc(100vh - 56px); }
+.sidebar { width: 260px; min-width: 260px; background: white; border-right: 1px solid #e5e7eb; padding: 24px 0; overflow-y: auto; position: sticky; top: 56px; height: calc(100vh - 56px); }
+.sidebar-section { margin-bottom: 8px; }
+.sidebar-section-title { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #9ca3af; padding: 12px 20px 6px; }
+.sidebar a { display: block; padding: 6px 20px; font-size: 0.9rem; color: #374151; border-left: 3px solid transparent; }
+.sidebar a:hover { background: #f6f7f1; color: #062625; text-decoration: none; }
+.sidebar a.active { color: #062625; font-weight: 600; border-left-color: #3d7a72; background: #f0faf9; }
+.content { flex: 1; padding: 48px 56px; max-width: 880px; }
+.content h1 { font-size: 2rem; font-weight: 700; border-bottom: 2px solid #e5e7eb; padding-bottom: 12px; margin-bottom: 24px; }
+.content h2 { font-size: 1.4rem; font-weight: 600; margin-top: 40px; margin-bottom: 16px; }
+.content h3 { font-size: 1.1rem; font-weight: 600; margin-top: 28px; margin-bottom: 12px; color: #374151; }
+.content h4 { font-size: 1rem; font-weight: 600; margin-top: 20px; margin-bottom: 8px; }
+.content p { margin-bottom: 16px; line-height: 1.75; }
+.content ul, .content ol { margin: 0 0 16px 24px; line-height: 1.75; }
+.content li { margin-bottom: 6px; }
+.content hr { border: none; border-top: 1px solid #e5e7eb; margin: 40px 0; }
+.content strong { font-weight: 600; }
+.content table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 0.95rem; }
+.content th { background: #f6f7f1; font-weight: 600; padding: 10px 16px; border: 1px solid #e5e7eb; text-align: left; }
+.content td { padding: 10px 16px; border: 1px solid #e5e7eb; vertical-align: top; }
+.content tr:nth-child(even) td { background: #fafafa; }
+.content code { background: #f3f4f6; border-radius: 4px; padding: 2px 6px; font-size: 0.875em; color: #1f2937; font-family: "SF Mono", Consolas, monospace; }
+.content pre { background: #1f2937; color: #e5e7eb; border-radius: 8px; padding: 20px; overflow-x: auto; margin: 24px 0; }
+.content pre code { background: none; padding: 0; color: #e5e7eb; }
+.content blockquote { border-left: 4px solid #3d7a72; background: #f0faf9; margin: 24px 0; padding: 14px 20px; border-radius: 0 8px 8px 0; }
+.content blockquote p { margin: 0; color: #065f46; font-size: 0.95rem; }
+.content details { border: 1px solid #e5e7eb; border-radius: 8px; margin: 10px 0; overflow: hidden; }
+.content summary { padding: 14px 20px; font-weight: 500; cursor: pointer; background: #fafafa; list-style: none; }
+.content summary::-webkit-details-marker { display: none; }
+.content summary::after { content: " +"; float: right; color: #6b7280; font-weight: 300; }
+.content details[open] summary::after { content: " −"; }
+.content details[open] summary { border-bottom: 1px solid #e5e7eb; }
+.content details > *:not(summary) { padding: 14px 20px; }
+.content details p:last-child { margin-bottom: 0; }
+</style>
+</head>
+<body>
+<header class="header">
+  <a href="file:////home/claude/wonderful-html2/index.html">Wonderful Docs</a>
+</header>
+<div class="layout">
+  <nav class="sidebar">    <div class="sidebar-section">
+      <div class="sidebar-section-title">Getting Started</div>
+      <a href="file:////home/claude/wonderful-html2/docs/getting-started/intro.html" class="">Introduction</a>
+      <a href="file:////home/claude/wonderful-html2/docs/getting-started/account-setup.html" class="">Account Setup</a>
+      <a href="file:////home/claude/wonderful-html2/docs/getting-started/user-management.html" class="">User Management</a>
+      <a href="file:////home/claude/wonderful-html2/docs/getting-started/account-security.html" class="">Account Security</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">Brands & Spaces</div>
+      <a href="file:////home/claude/wonderful-html2/docs/brands/brand-setup.html" class="">Brand Setup</a>
+      <a href="file:////home/claude/wonderful-html2/docs/brands/brand-guidelines.html" class="">Brand Guidelines</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">Assets</div>
+      <a href="file:////home/claude/wonderful-html2/docs/assets/library.html" class="">Asset Library</a>
+      <a href="file:////home/claude/wonderful-html2/docs/assets/organization.html" class="">Organizing Assets</a>
+      <a href="file:////home/claude/wonderful-html2/docs/assets/sharing.html" class="">Sharing Assets</a>
+      <a href="file:////home/claude/wonderful-html2/docs/assets/brand-assets.html" class="">Brand Assets</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">Workflow</div>
+      <a href="file:////home/claude/wonderful-html2/docs/workflow/overview.html" class="">Workflow Overview</a>
+      <a href="file:////home/claude/wonderful-html2/docs/workflow/tasks.html" class="">Tasks & Projects</a>
+      <a href="file:////home/claude/wonderful-html2/docs/workflow/approvals.html" class="">Reviews & Approvals</a>
+      <a href="file:////home/claude/wonderful-html2/docs/workflow/automation.html" class="active">Notifications</a>
+      <a href="file:////home/claude/wonderful-html2/docs/workflow/tables.html" class="">Tables</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">AI</div>
+      <a href="file:////home/claude/wonderful-html2/docs/ai/nova-ai.html" class="">Nova AI</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-title">Integrations</div>
+      <a href="file:////home/claude/wonderful-html2/docs/integrations/overview.html" class="">Overview</a>
+      <a href="file:////home/claude/wonderful-html2/docs/integrations/meta-ads.html" class="">Meta Ads</a>
+      <a href="file:////home/claude/wonderful-html2/docs/integrations/shopify.html" class="">Shopify</a>
+    </div>
+</nav>
+  <main class="content"><h1>Notifications &amp; Automation</h1>
+<p>Stay on top of campaign progress with in-app notifications and Slack alerts — triggered automatically as work moves through your workflow.</p>
+<hr />
+<h2>In-App Notifications</h2>
+<p>Wonderful sends notifications for:</p>
+<ul>
+<li>Tasks assigned to you</li>
+<li>Comments on tasks you're involved with</li>
+<li>@mentions in comments</li>
+<li>Phase changes on tasks you're subscribed to</li>
+<li>Asset status changes</li>
+</ul>
+<p>Access notifications from the bell icon in the top-right of the app.</p>
+<hr />
+<h2>Slack Integration</h2>
+<p>Connect Wonderful to Slack to route workflow notifications to your team's channels.</p>
+<p><strong>Setup:</strong></p>
+<ol>
+<li>Go to <strong>Workspace Settings → Integrations</strong></li>
+<li>Click <strong>Connect</strong> next to Slack</li>
+<li>Authorize with your Slack account</li>
+<li>Configure which events post to which channels</li>
+</ol>
+<p><strong>What gets posted to Slack:</strong></p>
+<ul>
+<li>Task created</li>
+<li>Task assigned</li>
+<li>Task phase changed</li>
+<li>Comment added</li>
+<li>Asset marked Ready</li>
+<li>Asset marked Needs Revision</li>
+</ul>
+<hr />
+<h2>Subscribing to Tasks</h2>
+<p>Subscribe to any task to receive notifications for all activity on it — even if you're not the assignee.</p>
+<ol>
+<li>Open the task</li>
+<li>Click <strong>...</strong> in the top-right</li>
+<li>Select <strong>Subscribe</strong></li>
+</ol>
+<hr />
+<h2>Frequently Asked Questions</h2>
+<details>
+<summary>Can I control which notifications I receive?</summary>
+
+Go to your profile (click your avatar) and adjust notification preferences for in-app and email notifications.
+
+</details>
+
+<details>
+<summary>Can I route different events to different Slack channels?</summary>
+
+Yes. When configuring the Slack integration, you can specify which events post to which channels — for example, routing client approval notifications to one channel and internal task updates to another.
+
+</details>
+
+<details>
+<summary>Are notifications sent for every comment?</summary>
+
+You receive notifications for comments on tasks you're assigned to, subscribed to, or @mentioned in. You won't receive notifications for comments on tasks you have no involvement with.
+
+</details></main>
+</div>
+</body>
+</html>
